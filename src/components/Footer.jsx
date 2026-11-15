@@ -189,6 +189,9 @@ export default function Footer() {
               <p className="text-slate-300 leading-snug font-normal">
                 {COMPANY_CONFIG.headOffice.fullAddress}
               </p>
+              <p className="text-slate-400 text-[10.5px] pt-0.5">
+                Phone / WhatsApp: <a href="tel:+919542666644" className="text-sky-400 hover:underline">+91 9542666644</a> / <a href="tel:+919666877577" className="text-sky-400 hover:underline">+91 9666877577</a>
+              </p>
             </div>
 
             {/* Authorised Distributor in Tamil Nadu */}
