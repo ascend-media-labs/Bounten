@@ -113,6 +113,7 @@ export const HARD_WATER_PROBLEMS = [
   {
     id: "laundry-cleaning",
     title: "Laundry & Cleaning",
+    imagePosition: "center 15%",
     category: "Fabric Care & Detergent Savings",
     cardImage: "/images/problems/problem_laundry.jpg",
     accentColor: "purple",

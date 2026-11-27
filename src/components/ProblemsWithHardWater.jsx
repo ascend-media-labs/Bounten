@@ -62,7 +62,7 @@ export default function ProblemsWithHardWater() {
         </AnimatedSection>
 
         {/* 4 Problems Cards Grid */}
-        <div className="relative z-10 w-full max-w-xs sm:max-w-xl lg:max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
+        <div className="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
           {HARD_WATER_PROBLEMS.map((problem, idx) => (
             <AnimatedSection
               key={problem.id}
@@ -85,10 +85,11 @@ export default function ProblemsWithHardWater() {
                 aria-label={`View details about ${problem.title}`}
               >
                 {/* Problem Photo */}
-                <div className="relative w-full aspect-square overflow-hidden bg-white">
+                <div className="relative w-full aspect-[4/3] overflow-hidden bg-white">
                   <img
                     src={problem.cardImage}
                     alt={problem.title}
+                    style={{ objectPosition: problem.imagePosition }}
                     className="w-full h-full block object-cover transform group-hover:scale-[1.02] transition-transform duration-300 ease-out"
                     loading="lazy"
                   />

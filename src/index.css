@@ -65,6 +65,13 @@ div > p {
   }
 }
 
+/* Centred blocks keep their paragraphs centred (overrides the justification above) */
+.text-center p,
+p.text-center {
+  text-align: center !important;
+  text-align-last: center !important;
+}
+
 /* Custom smooth scrollbar */
 ::-webkit-scrollbar {
   width: 9px;

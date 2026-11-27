@@ -36,7 +36,7 @@ export default function WhyWaterSoftenerRequired() {
           Why is a <span className="text-[#0070cc]">Water Softener</span> Required..?
         </h2>
 
-        <div className="relative max-w-5xl mx-auto rounded-3xl bg-gradient-to-r from-white via-sky-50/60 to-[#eaf5fc] border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
+        <div className="relative rounded-3xl bg-gradient-to-r from-white via-sky-50/60 to-[#eaf5fc] border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
 
           <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
             
@@ -50,7 +50,7 @@ export default function WhyWaterSoftenerRequired() {
                   <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#e1f2fc] text-[#0070cc] flex items-center justify-center flex-shrink-0 shadow-2xs mt-0.5">
                     <MineralCrystalsIcon className="w-6 h-6 text-[#0070cc]" />
                   </div>
-                  <p className="text-xs sm:text-sm md:text-[15px] text-slate-700 leading-relaxed font-normal">
+                  <p className="text-xs sm:text-sm md:text-base xl:text-lg text-slate-700 leading-relaxed font-normal">
                     A water softener reduces hardness-causing minerals like calcium and magnesium, preventing scale build-up in pipes, taps and appliances.
                   </p>
                 </div>
@@ -60,7 +60,7 @@ export default function WhyWaterSoftenerRequired() {
                   <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#e1f2fc] text-[#0070cc] flex items-center justify-center flex-shrink-0 shadow-2xs mt-0.5">
                     <ShieldCheck className="w-6 h-6 text-[#0070cc]" strokeWidth={2} />
                   </div>
-                  <p className="text-xs sm:text-sm md:text-[15px] text-slate-700 leading-relaxed font-normal">
+                  <p className="text-xs sm:text-sm md:text-base xl:text-lg text-slate-700 leading-relaxed font-normal">
                     It helps protect plumbing, improve cleaning efficiency and keep surfaces free from hard-water deposits.
                   </p>
                 </div>
@@ -79,7 +79,7 @@ export default function WhyWaterSoftenerRequired() {
             </div>
 
             {/* Right Photo Area (Shower, Tap & Floor Limescale) */}
-            <div className="lg:col-span-4 relative aspect-square lg:self-center w-full max-w-[260px] sm:max-w-xs mx-auto overflow-hidden">
+            <div className="lg:col-span-4 relative aspect-square lg:self-center w-full max-w-[260px] sm:max-w-xs mx-auto lg:mr-8 lg:justify-self-end overflow-hidden">
               <img
                 src="/images/problems/softener_required_scale.webp"
                 alt="Hard water limescale build-up on a shower head, basin tap and floor tiles"

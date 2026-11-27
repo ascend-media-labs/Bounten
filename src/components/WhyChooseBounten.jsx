@@ -36,7 +36,7 @@ export default function WhyChooseBounten() {
             </div>
 
             {/* 3 "NO" tiles */}
-            <div className="w-full max-w-4xl grid grid-cols-3 gap-2.5 sm:gap-4">
+            <div className="w-full grid grid-cols-3 gap-2.5 sm:gap-4">
               {ITEMS.map(({ id, image, label, note }) => (
                 <div
                   key={id}
