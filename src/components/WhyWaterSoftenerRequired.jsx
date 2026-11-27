@@ -31,18 +31,18 @@ export default function WhyWaterSoftenerRequired() {
   return (
     <section className="w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12">
       <AnimatedSection animation="fade-up" duration={700}>
-        <div className="relative rounded-3xl bg-gradient-to-r from-white via-sky-50/60 to-[#eaf5fc] border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
-          
+        {/* Section Title */}
+        <h2 className="mb-3.5 sm:mb-4 text-center text-2xl sm:text-3xl md:text-4xl font-black text-[#081C3B] tracking-tight leading-snug">
+          Why is a <span className="text-[#0070cc]">Water Softener</span> Required..?
+        </h2>
+
+        <div className="relative max-w-5xl mx-auto rounded-3xl bg-gradient-to-r from-white via-sky-50/60 to-[#eaf5fc] border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden">
+
           <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
             
             {/* Left Content Area (Editable Text & Icons) */}
-            <div className="lg:col-span-8 p-5 sm:p-6 lg:p-7 xl:p-8 flex flex-col justify-between space-y-4 sm:space-y-4.5 relative z-10">
+            <div className="lg:col-span-8 p-5 sm:p-6 lg:p-7 xl:p-8 flex flex-col justify-center space-y-4 sm:space-y-4.5 relative z-10">
               
-              {/* Section Title */}
-              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[30px] font-black text-[#081C3B] tracking-tight leading-snug">
-                Why is a <span className="text-[#0070cc]">Water Softener</span> Required..?
-              </h2>
-
               {/* Core Feature Bullet Points */}
               <div className="space-y-3 sm:space-y-3.5 pt-0.5">
                 {/* Point 1: Mineral reduction */}
@@ -79,7 +79,7 @@ export default function WhyWaterSoftenerRequired() {
             </div>
 
             {/* Right Photo Area (Shower, Tap & Floor Limescale) */}
-            <div className="lg:col-span-4 relative aspect-square lg:self-center w-full overflow-hidden">
+            <div className="lg:col-span-4 relative aspect-square lg:self-center w-full max-w-[260px] sm:max-w-xs mx-auto overflow-hidden">
               <img
                 src="/images/problems/softener_required_scale.webp"
                 alt="Hard water limescale build-up on a shower head, basin tap and floor tiles"

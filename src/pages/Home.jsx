@@ -22,16 +22,11 @@ import {
   Award,
   Layers,
   Droplet,
-  TrendingUp,
-  ShowerHead,
-  WashingMachine,
-  Flame,
-  Grid2X2
+  TrendingUp
 } from 'lucide-react';
-import { PRODUCTS_DATA, PRODUCT_HIGHLIGHTS } from '../data/products';
+import { PRODUCTS_DATA } from '../data/products';
 import { SOLUTIONS_DATA } from '../data/solutions';
 import { SERVICES_DATA } from '../data/services';
-import { GALLERY_ITEMS } from '../data/gallery';
 import { ABOUT_DATA } from '../data/about';
 import { COMPANY_CONFIG } from '../data/config';
 import AnimatedSection from '../components/AnimatedSection';
@@ -40,6 +35,7 @@ import ProblemsWithHardWater from '../components/ProblemsWithHardWater';
 import WhyWaterSoftenerRequired from '../components/WhyWaterSoftenerRequired';
 import WhyChooseBounten from '../components/WhyChooseBounten';
 import ProductSeriesCards from '../components/ProductSeriesCards';
+import ApplicationsCarousel from '../components/ApplicationsCarousel';
 import { openGeneralEnquiry } from '../utils/whatsapp';
 
 // High-resolution realistic water treatment background carousel slides (strictly only 2 slides)
@@ -234,9 +230,6 @@ export default function Home() {
     }
   }, [location.hash]);
 
-  // Gallery preview (top 6 images)
-  const galleryPreview = GALLERY_ITEMS.slice(0, 6);
-
   const solutionIcons = {
     residential: HomeIcon,
     commercial: Building2,
@@ -370,9 +363,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* KEY TRUST SPECIFICATIONS STRIP WITH AUTO-INCREMENT ON SCROLL */}
-      <TrustSpecsBar />
-
       {/* 2. PROBLEMS WITH HARD WATER SECTION */}
       <ProblemsWithHardWater />
 
@@ -382,12 +372,15 @@ export default function Home() {
       {/* WHY CHOOSE BOUNTEN WATER SOFTENERS SECTION */}
       <WhyChooseBounten />
 
+      {/* KEY TRUST SPECIFICATIONS STRIP WITH AUTO-INCREMENT ON SCROLL */}
+      <TrustSpecsBar />
+
       {/* 3. PRODUCT SERIES CATEGORIES OVERVIEW - id="products" */}
       <section id="products" className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 space-y-3.5 sm:space-y-4.5 relative">
         
         {/* Product Series Header */}
         <AnimatedSection animation="fade-up" duration={700}>
-          <div className="relative flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div className="relative flex flex-col items-center text-center gap-3">
             
             {/* Header Text */}
             <div className="space-y-1 max-w-2xl relative z-10">
@@ -407,7 +400,7 @@ export default function Home() {
             {/* View Full Catalogue Button */}
             <Link
               to="/products"
-              className="btn-press inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#081C3B] bg-white border border-sky-300 rounded-full px-4 py-2 sm:px-5 sm:py-2.5 shadow-xs hover:border-sky-500 hover:text-sky-600 hover:shadow-md transition-all group flex-shrink-0 self-start sm:self-auto relative z-10"
+              className="btn-press inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#081C3B] bg-white border border-sky-300 rounded-full px-4 py-2 sm:px-5 sm:py-2.5 shadow-xs hover:border-sky-500 hover:text-sky-600 hover:shadow-md transition-all group flex-shrink-0 relative z-10"
             >
               <span>View Full Catalogue ({PRODUCTS_DATA.length})</span>
               <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform text-sky-600" />
@@ -426,7 +419,7 @@ export default function Home() {
 
           {/* Section Header */}
           <AnimatedSection animation="fade-up" duration={700}>
-            <div className="relative z-10 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="relative z-10 flex flex-col items-center text-center gap-3">
               <div className="space-y-1">
                 <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#0070cc]">
                   <span>APPLICATIONS & USES</span>
@@ -443,7 +436,7 @@ export default function Home() {
 
               <Link
                 to="/solutions"
-                className="btn-press inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0070cc] hover:text-white bg-white/95 hover:bg-[#0070cc] border border-sky-300 hover:border-[#0070cc] rounded-full px-4 py-2 sm:px-5 sm:py-2.5 shadow-2xs hover:shadow-md transition-all group flex-shrink-0 self-start sm:self-auto relative z-10"
+                className="btn-press inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0070cc] hover:text-white bg-white/95 hover:bg-[#0070cc] border border-sky-300 hover:border-[#0070cc] rounded-full px-4 py-2 sm:px-5 sm:py-2.5 shadow-2xs hover:shadow-md transition-all group flex-shrink-0 relative z-10"
               >
                 <span>View All Solutions</span>
                 <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
@@ -451,233 +444,8 @@ export default function Home() {
             </div>
           </AnimatedSection>
 
-          {/* 3 Premium Theme Cards: Residential (Blue), Commercial (Green), Everyday (Orange) */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 lg:gap-6 relative z-10 items-stretch">
-            
-            {/* Card 1: Residential Applications (Blue) */}
-            <AnimatedSection animation="fade-up" delay={100} duration={700} className="h-full">
-              <div className="bg-white rounded-3xl border border-sky-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col justify-between group relative h-full">
-                
-                {/* Top Image + Wave Cutout + Floating Badge */}
-                <div className="relative h-44 sm:h-48 md:h-52 w-full flex-shrink-0">
-                  <div className="absolute inset-0 overflow-hidden">
-                    <img
-                      src="/images/solutions/card_residential_top.jpg"
-                      alt="Residential Applications - Luxury Villa"
-                      className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
-                      loading="lazy"
-                    />
-                    {/* Organic Wave Cutout with Smooth Curve */}
-                    <div className="absolute -bottom-0.5 left-0 right-0 h-10 pointer-events-none">
-                      <svg
-                        viewBox="0 0 400 45"
-                        preserveAspectRatio="none"
-                        className="w-full h-full text-white fill-current"
-                      >
-                        <path d="M0,20 C90,42 160,8 240,30 C320,48 370,18 400,24 L400,45 L0,45 Z" />
-                      </svg>
-                      <svg
-                        viewBox="0 0 400 45"
-                        preserveAspectRatio="none"
-                        className="absolute inset-0 w-full h-full fill-none pointer-events-none"
-                      >
-                        <path
-                          d="M0,20 C90,42 160,8 240,30 C320,48 370,18 400,24"
-                          stroke="#bae6fd"
-                          strokeWidth="2.5"
-                        />
-                      </svg>
-                    </div>
-                  </div>
-
-                  {/* Floating Squircle Category Icon */}
-                  <div className="absolute -bottom-4 left-5 sm:left-6 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-[#0284c7] to-[#0369a1] text-white flex items-center justify-center shadow-md shadow-sky-500/30 border-2 border-white z-10 transform group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
-                    <HomeIcon className="w-5 h-5 sm:w-5.5 sm:h-5.5 text-white" strokeWidth={2.4} />
-                  </div>
-                </div>
-
-                {/* Content Area */}
-                <div className="p-5 sm:p-6 pt-6 sm:pt-7 flex flex-col justify-between flex-grow relative z-10 space-y-4">
-                  <div className="space-y-3.5">
-                    <h3 className="text-lg sm:text-xl font-black text-[#081C3B] tracking-tight">
-                      {PRODUCT_HIGHLIGHTS.applications.residential.title}
-                    </h3>
-                    <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700">
-                      {PRODUCT_HIGHLIGHTS.applications.residential.items.map((item, idx) => (
-                        <li key={idx} className="flex items-center gap-2.5">
-                          <div className="w-4 h-4 rounded-full border border-sky-400 bg-sky-50 text-[#0284c7] flex items-center justify-center flex-shrink-0">
-                            <Check className="w-2.5 h-2.5" strokeWidth={3} />
-                          </div>
-                          <span className="font-medium text-slate-700 leading-snug">{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Bottom Right Decoration */}
-                  <img
-                    src="/images/solutions/card1_splash.png"
-                    alt=""
-                    className="absolute bottom-0 right-0 w-28 sm:w-32 pointer-events-none select-none opacity-90 z-0"
-                    loading="lazy"
-                  />
-                </div>
-
-              </div>
-            </AnimatedSection>
-
-            {/* Card 2: Commercial Applications (Green) */}
-            <AnimatedSection animation="fade-up" delay={200} duration={700} className="h-full">
-              <div className="bg-white rounded-3xl border border-emerald-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col justify-between group relative h-full">
-                
-                {/* Top Image + Wave Cutout + Floating Badge */}
-                <div className="relative h-44 sm:h-48 md:h-52 w-full flex-shrink-0">
-                  <div className="absolute inset-0 overflow-hidden">
-                    <img
-                      src="/images/solutions/card_commercial_top.jpg"
-                      alt="Commercial Applications - Hotel & Offices"
-                      className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
-                      loading="lazy"
-                    />
-                    {/* Organic Wave Cutout with Smooth Curve */}
-                    <div className="absolute -bottom-0.5 left-0 right-0 h-10 pointer-events-none">
-                      <svg
-                        viewBox="0 0 400 45"
-                        preserveAspectRatio="none"
-                        className="w-full h-full text-white fill-current"
-                      >
-                        <path d="M0,20 C90,42 160,8 240,30 C320,48 370,18 400,24 L400,45 L0,45 Z" />
-                      </svg>
-                      <svg
-                        viewBox="0 0 400 45"
-                        preserveAspectRatio="none"
-                        className="absolute inset-0 w-full h-full fill-none pointer-events-none"
-                      >
-                        <path
-                          d="M0,20 C90,42 160,8 240,30 C320,48 370,18 400,24"
-                          stroke="#a7f3d0"
-                          strokeWidth="2.5"
-                        />
-                      </svg>
-                    </div>
-                  </div>
-
-                  {/* Floating Squircle Category Icon */}
-                  <div className="absolute -bottom-4 left-5 sm:left-6 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-[#10b981] to-[#059669] text-white flex items-center justify-center shadow-md shadow-emerald-500/30 border-2 border-white z-10 transform group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
-                    <Building2 className="w-5 h-5 sm:w-5.5 sm:h-5.5 text-white" strokeWidth={2.4} />
-                  </div>
-                </div>
-
-                {/* Content Area */}
-                <div className="p-5 sm:p-6 pt-6 sm:pt-7 flex flex-col justify-between flex-grow relative z-10 space-y-4">
-                  <div className="space-y-3.5">
-                    <h3 className="text-lg sm:text-xl font-black text-[#081C3B] tracking-tight">
-                      {PRODUCT_HIGHLIGHTS.applications.commercial.title}
-                    </h3>
-                    <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700">
-                      {PRODUCT_HIGHLIGHTS.applications.commercial.items.map((item, idx) => (
-                        <li key={idx} className="flex items-center gap-2.5">
-                          <div className="w-4 h-4 rounded-full border border-emerald-400 bg-emerald-50 text-[#10b981] flex items-center justify-center flex-shrink-0">
-                            <Check className="w-2.5 h-2.5" strokeWidth={3} />
-                          </div>
-                          <span className="font-medium text-slate-700 leading-snug">{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Bottom Right Decoration */}
-                  <img
-                    src="/images/solutions/card2_skyline.png"
-                    alt=""
-                    className="absolute bottom-0 right-0 w-24 sm:w-28 pointer-events-none select-none opacity-85 z-0"
-                    loading="lazy"
-                  />
-                </div>
-
-              </div>
-            </AnimatedSection>
-
-            {/* Card 3: Everyday Applications (Orange) */}
-            <AnimatedSection animation="fade-up" delay={300} duration={700} className="h-full">
-              <div className="bg-white rounded-3xl border border-amber-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col justify-between group relative h-full">
-                
-                {/* Top Image + Wave Cutout + Floating Badge */}
-                <div className="relative h-44 sm:h-48 md:h-52 w-full flex-shrink-0">
-                  <div className="absolute inset-0 overflow-hidden">
-                    <img
-                      src="/images/solutions/card_everyday_top.jpg"
-                      alt="Everyday Applications - Shower & Bathroom"
-                      className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
-                      loading="lazy"
-                    />
-                    {/* Organic Wave Cutout with Smooth Curve */}
-                    <div className="absolute -bottom-0.5 left-0 right-0 h-10 pointer-events-none">
-                      <svg
-                        viewBox="0 0 400 45"
-                        preserveAspectRatio="none"
-                        className="w-full h-full text-white fill-current"
-                      >
-                        <path d="M0,20 C90,42 160,8 240,30 C320,48 370,18 400,24 L400,45 L0,45 Z" />
-                      </svg>
-                      <svg
-                        viewBox="0 0 400 45"
-                        preserveAspectRatio="none"
-                        className="absolute inset-0 w-full h-full fill-none pointer-events-none"
-                      >
-                        <path
-                          d="M0,20 C90,42 160,8 240,30 C320,48 370,18 400,24"
-                          stroke="#fed7aa"
-                          strokeWidth="2.5"
-                        />
-                      </svg>
-                    </div>
-                  </div>
-
-                  {/* Floating Squircle Category Icon */}
-                  <div className="absolute -bottom-4 left-5 sm:left-6 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-[#f97316] to-[#ea580c] text-white flex items-center justify-center shadow-md shadow-amber-500/30 border-2 border-white z-10 transform group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
-                    <Droplets className="w-5 h-5 sm:w-5.5 sm:h-5.5 text-white" strokeWidth={2.4} />
-                  </div>
-                </div>
-
-                {/* Content Area */}
-                <div className="p-5 sm:p-6 pt-6 sm:pt-7 flex flex-col justify-between flex-grow relative z-10 space-y-4">
-                  <div className="space-y-3.5">
-                    <h3 className="text-lg sm:text-xl font-black text-[#081C3B] tracking-tight">
-                      {PRODUCT_HIGHLIGHTS.applications.everyday.title}
-                    </h3>
-                    <ul className="space-y-2 text-xs sm:text-[13px] text-slate-700">
-                      {PRODUCT_HIGHLIGHTS.applications.everyday.items.map((item, idx) => {
-                        const iconMap = [ShowerHead, WashingMachine, Flame, Utensils, Wrench, Grid2X2];
-                        const ItemIcon = iconMap[idx] || Droplets;
-                        return (
-                          <li key={idx} className="flex items-start gap-2.5">
-                            <div className="w-5 h-5 rounded-md bg-amber-50 border border-amber-200/80 text-amber-600 flex items-center justify-center flex-shrink-0 mt-0.5 shadow-2xs">
-                              <ItemIcon className="w-3.5 h-3.5" strokeWidth={2.2} />
-                            </div>
-                            <div className="leading-snug">
-                              <strong className="text-slate-900 font-bold">{item.name}:</strong>{' '}
-                              <span className="text-slate-600">{item.description}</span>
-                            </div>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  </div>
-
-                  {/* Bottom Right Decoration */}
-                  <img
-                    src="/images/solutions/card3_wave.png"
-                    alt=""
-                    className="absolute bottom-0 right-0 w-28 sm:w-32 pointer-events-none select-none opacity-85 z-0"
-                    loading="lazy"
-                  />
-                </div>
-
-              </div>
-            </AnimatedSection>
-
-          </div>
+          {/* Horizontal scrolling application images */}
+          <ApplicationsCarousel />
 
         </div>
       </section>
@@ -685,7 +453,7 @@ export default function Home() {
       {/* 5. SERVICES OVERVIEW - id="services" */}
       <section id="services" className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 space-y-3.5 sm:space-y-4">
         <AnimatedSection animation="fade-up" duration={700}>
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div className="flex flex-col items-center text-center gap-3">
             <div>
               <span className="text-xs font-extrabold uppercase tracking-wider text-sky-600">
                 Reliable Technical Support
@@ -700,7 +468,7 @@ export default function Home() {
 
             <Link
               to="/services"
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-600 hover:text-sky-800 self-start sm:self-auto group flex-shrink-0"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-600 hover:text-sky-800 group flex-shrink-0"
             >
               <span>View All Services</span>
               <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
@@ -758,9 +526,9 @@ export default function Home() {
             <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-100/30 rounded-full blur-3xl pointer-events-none -ml-20 -mb-20" />
 
             {/* Header Area */}
-            <div className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-3 pb-4 sm:pb-5 border-b border-slate-100">
+            <div className="relative z-10 flex flex-col items-center text-center gap-3 pb-4 sm:pb-5 border-b border-slate-100">
               <div className="space-y-1.5 max-w-2xl">
-                <div className="flex items-center gap-2">
+                <div className="flex items-center justify-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-[#0070cc] animate-pulse" />
                   <span className="text-[11px] font-black uppercase tracking-wider text-[#0070cc]">
                     PROVEN SYSTEM ADVANTAGES
@@ -776,7 +544,7 @@ export default function Home() {
 
               <Link
                 to="/benefits"
-                className="btn-press inline-flex items-center gap-2 bg-gradient-to-r from-[#0066cc] to-[#0099ff] hover:from-[#0055b3] hover:to-[#0088ee] text-white px-4 py-2 sm:px-5 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all group flex-shrink-0 self-start md:self-auto"
+                className="btn-press inline-flex items-center gap-2 bg-gradient-to-r from-[#0066cc] to-[#0099ff] hover:from-[#0055b3] hover:to-[#0088ee] text-white px-4 py-2 sm:px-5 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all group flex-shrink-0"
               >
                 <span>View Full Benefits & Technology Guide</span>
                 <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
@@ -908,7 +676,7 @@ export default function Home() {
                 {/* Right Integrated Visual */}
                 <div className="absolute right-0 top-0 bottom-0 w-[49%] sm:w-[50%] h-full pointer-events-none select-none overflow-hidden z-0 flex items-center justify-end">
                   <img
-                    src="/images/warranty/warranty_shield.png"
+                    src="/images/warranty/warranty_shield.svg"
                     alt="Unconditional Manufacturer Warranty Shield"
                     className="w-full h-full object-cover object-right transform group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
@@ -962,7 +730,7 @@ export default function Home() {
                 {/* Right Integrated Visual */}
                 <div className="absolute right-0 top-0 bottom-0 w-[49%] sm:w-[50%] h-full pointer-events-none select-none overflow-hidden z-0 flex items-center justify-end">
                   <img
-                    src="/images/warranty/water_splash.png"
+                    src="/images/warranty/water_splash.svg"
                     alt="Water Quality Compatibility Splash"
                     className="w-full h-full object-cover object-right transform group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
@@ -1016,7 +784,7 @@ export default function Home() {
                 {/* Right Integrated Visual */}
                 <div className="absolute right-0 top-0 bottom-0 w-[49%] sm:w-[50%] h-full pointer-events-none select-none overflow-hidden z-0 flex items-center justify-end">
                   <img
-                    src="/images/warranty/stainless_steel_pipes.png"
+                    src="/images/warranty/stainless_steel_pipes.svg"
                     alt="ISO Standards and Stainless Steel Materials"
                     className="w-full h-full object-cover object-right transform group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
@@ -1029,59 +797,6 @@ export default function Home() {
 
           </div>
         </AnimatedSection>
-      </section>
-
-      {/* 6. GALLERY PREVIEW - id="gallery" */}
-      <section id="gallery" className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 space-y-3.5 sm:space-y-4">
-        <AnimatedSection animation="fade-up" duration={700}>
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-            <div>
-              <span className="text-xs font-extrabold uppercase tracking-wider text-sky-600">
-                Field Installations
-              </span>
-              <h2 className="text-xl sm:text-2xl font-bold text-[#081C3B]">
-                Real Installations Across India
-              </h2>
-              <p className="text-slate-600 text-sm mt-0.5 max-w-2xl">
-                Take a look at Bounten water softeners installed in residential apartments, luxury villas, gated communities, and commercial spaces.
-              </p>
-            </div>
-
-            <Link
-              to="/gallery"
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-600 hover:text-sky-800 self-start sm:self-auto group flex-shrink-0"
-            >
-              <span>View Full Gallery</span>
-              <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
-            </Link>
-          </div>
-        </AnimatedSection>
-
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
-          {galleryPreview.map((item, idx) => (
-            <AnimatedSection key={item.id} animation="zoom" delay={idx * 80} duration={600}>
-              <div className="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 shadow-xs hover:shadow-lg hover-lift transition-all duration-400">
-                <img
-                  src={item.image || item.src}
-                  alt={item.title}
-                  className="w-full h-full object-cover transform group-hover:scale-115 transition-transform duration-700 ease-out"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-2.5">
-                  <span className="text-white text-[11px] font-semibold line-clamp-2">
-                    {item.title}
-                  </span>
-                </div>
-              </div>
-            </AnimatedSection>
-          ))}
-        </div>
-
-        {/* Conditions disclaimer */}
-        <div className="pt-2 text-slate-500 text-xs sm:text-[13px] space-y-0.5 text-left">
-          <p className="font-semibold text-slate-700">*Conditions apply</p>
-          <p className="text-slate-500">Depends on input water conditions</p>
-        </div>
       </section>
 
     </div>

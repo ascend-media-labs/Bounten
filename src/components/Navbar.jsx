@@ -38,7 +38,7 @@ export default function Navbar() {
       return;
     }
 
-    const sections = ['home', 'about', 'products', 'services', 'benefits', 'solutions', 'gallery'];
+    const sections = ['home', 'about', 'products', 'solutions', 'services', 'benefits'];
 
     const handleScrollSpy = () => {
       // Top of page

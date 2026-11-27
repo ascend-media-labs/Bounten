@@ -38,7 +38,7 @@ export const HARD_WATER_PROBLEMS = [
   },
   {
     id: "scaling-taps-showers",
-    title: "Scaling & Build-up on Taps, Showers & Floors",
+    title: "Scaling Build-up on Taps & Showers",
     category: "Bathroom Fixtures & Surface Protection",
     cardImage: "/images/problems/problem_scaling.jpg",
     accentColor: "emerald",

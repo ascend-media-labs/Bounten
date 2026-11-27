@@ -17,10 +17,10 @@ export default function WhyChooseBounten() {
           <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-sky-300/80 to-transparent" />
           <div className="absolute -top-32 right-1/4 w-96 h-72 rounded-full bg-sky-400/20 blur-3xl pointer-events-none" />
 
-          <div className="relative grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8 p-5 sm:p-7 lg:p-8">
+          <div className="relative flex flex-col items-center gap-6 lg:gap-8 p-5 sm:p-7 lg:p-8">
 
             {/* Heading & description */}
-            <div className="lg:col-span-5 space-y-3">
+            <div className="max-w-3xl space-y-3 text-center">
               <span className="block text-[11px] font-black uppercase tracking-[0.25em] text-sky-300">
                 The Bounten Difference
               </span>
@@ -36,7 +36,7 @@ export default function WhyChooseBounten() {
             </div>
 
             {/* 3 "NO" tiles */}
-            <div className="lg:col-span-7 grid grid-cols-3 gap-2.5 sm:gap-4">
+            <div className="w-full max-w-4xl grid grid-cols-3 gap-2.5 sm:gap-4">
               {ITEMS.map(({ id, image, label, note }) => (
                 <div
                   key={id}
