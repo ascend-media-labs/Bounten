@@ -15,6 +15,14 @@ export const CATEGORIES = [
   "Zoftner Quick Fix"
 ];
 
+// Photo slideshow shown on every Zoftner Pro product card
+export const PRO_SLIDES = [
+  "/images/products/pro-slides/rooftop-closed.jpg",
+  "/images/products/pro-slides/rooftop-open.jpg",
+  "/images/products/pro-slides/poolside.jpg",
+  "/images/products/pro-slides/mall.jpg"
+];
+
 export const PRODUCT_HIGHLIGHTS = {
   headline: "One Smart Solution. Multiple Applications. Better Water for Everyday Living.",
   technology: "Advanced Electrolysis Technology for Healthy, Soft & Scale-Free Living.",
@@ -291,9 +299,9 @@ export const PRODUCTS_DATA = [
     ],
     "name": "Zoftnor Max Easyfit W1",
     "slug": "zoftner-pro-max-w1",
-    "category": "Zoftner Pro",
-    "hasBagFilter": true,
-    "filterNote": "Includes high-efficiency bag filter",
+    "category": "Zoftner Quick Fix",
+    "hasBagFilter": false,
+    "filterNote": "Without bag filter",
     "price": 54087,
     "originalPrice": 62000,
     "rating": 4.9,
@@ -301,16 +309,16 @@ export const PRODUCTS_DATA = [
     "popularity": 97,
     "dateAdded": "2024-03-01",
     "image": "/images/products/zoftnor-max-w1.png",
-    "shortDescription": "Compact whole-house 1,000 LPH electrolysis water softener bundled with bag filter for apartments and compact residences.",
-    "description": "Zoftner Pro Max W1 combines Bounten's signature electrolytic water treatment reactor with an integrated sediment bag filter. Designed for 1-2 BHK apartments and compact independent homes, it transforms scale-forming hardness into soft Aragonite crystals with zero salt refills, zero water wastage, and no chemical additives.",
+    "shortDescription": "Compact whole-house 1,000 LPH electrolysis water softener without a bag filter, for apartments and compact residences.",
+    "description": "Zoftnor Max Easyfit W1 uses Bounten's signature electrolytic water treatment reactor for direct inline fitment without a bag filter. Designed for 1-2 BHK apartments and compact independent homes, it transforms scale-forming hardness into soft Aragonite crystals with zero salt refills, zero water wastage, and no chemical additives.",
     "specifications": [
       {
         "label": "Category",
-        "value": "Zoftner Pro (Includes Bag Filter)"
+        "value": "Zoftner Quick Fix (Without Bag Filter)"
       },
       {
         "label": "Bag Filter Included",
-        "value": "Yes — Complete Pre-Filtration Bag Unit"
+        "value": "No — Direct Inline Fitment"
       },
       {
         "label": "Flow Capacity",
@@ -358,7 +366,7 @@ export const PRODUCTS_DATA = [
       }
     ],
     "features": [
-      "Includes a washable bag filter for comprehensive physical and chemical protection",
+      "Compact direct inline fitment without a bag filter",
       "Resin-Free, Salt-Free, Chemical-Free electrolysis technology",
       "TDS input tolerance up to 1,999 ppm (backwash above 2,000 ppm)",
       "1-Year Unconditional Warranty on cabinet body & electrical parts",

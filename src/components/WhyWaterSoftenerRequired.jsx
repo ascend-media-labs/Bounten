@@ -36,20 +36,12 @@ export default function WhyWaterSoftenerRequired() {
           <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
             
             {/* Left Content Area (Editable Text & Icons) */}
-            <div className="lg:col-span-7 p-5 sm:p-6 lg:p-7 xl:p-8 flex flex-col justify-between space-y-4 sm:space-y-4.5 relative z-10">
+            <div className="lg:col-span-8 p-5 sm:p-6 lg:p-7 xl:p-8 flex flex-col justify-between space-y-4 sm:space-y-4.5 relative z-10">
               
-              {/* Header with Official BOUNTEN Logo & Title */}
-              <div className="flex items-center gap-3 sm:gap-4 md:gap-5">
-                <img
-                  src="/images/bounten_official_logo.png"
-                  alt="BOUNTEN"
-                  className="h-7 sm:h-9 md:h-10 w-auto object-contain flex-shrink-0"
-                />
-                <div className="hidden sm:block w-[1.5px] h-9 sm:h-10 bg-slate-300 flex-shrink-0" />
-                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[30px] font-black text-[#081C3B] tracking-tight leading-snug">
-                  Why is a <span className="text-[#0070cc]">Water Softener</span> Required..?
-                </h2>
-              </div>
+              {/* Section Title */}
+              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[30px] font-black text-[#081C3B] tracking-tight leading-snug">
+                Why is a <span className="text-[#0070cc]">Water Softener</span> Required..?
+              </h2>
 
               {/* Core Feature Bullet Points */}
               <div className="space-y-3 sm:space-y-3.5 pt-0.5">
@@ -86,32 +78,14 @@ export default function WhyWaterSoftenerRequired() {
 
             </div>
 
-            {/* Right Photo Area (Showerhead Limescale & Crystal Macro Zoom) */}
-            <div className="lg:col-span-5 relative min-h-[260px] sm:min-h-[320px] lg:min-h-[420px] overflow-hidden bg-slate-100">
+            {/* Right Photo Area (Shower, Tap & Floor Limescale) */}
+            <div className="lg:col-span-4 relative aspect-square lg:self-center w-full overflow-hidden">
               <img
-                src="/images/problems/shower_scale_macro.jpg"
-                alt="Hard water limescale build-up on shower head with microscopic calcium crystal view"
-                className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700 ease-out"
+                src="/images/problems/softener_required_scale.webp"
+                alt="Hard water limescale build-up on a shower head, basin tap and floor tiles"
+                className="absolute inset-0 w-full h-full object-cover"
                 loading="lazy"
               />
-
-              {/* Desktop Curved Swoosh Divider Edge with Blue Accent */}
-              <div className="hidden lg:block absolute inset-y-0 -left-1 w-20 xl:w-24 pointer-events-none">
-                <svg
-                  viewBox="0 0 100 100"
-                  preserveAspectRatio="none"
-                  className="w-full h-full text-[#eaf5fc] fill-current"
-                >
-                  <path d="M0,0 L85,0 C55,30 20,70 0,100 L0,0 Z" />
-                  <path
-                    d="M85,0 C55,30 20,70 0,100"
-                    fill="none"
-                    stroke="#38bdf8"
-                    strokeWidth="3.5"
-                    className="opacity-90"
-                  />
-                </svg>
-              </div>
             </div>
 
           </div>

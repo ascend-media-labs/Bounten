@@ -78,10 +78,11 @@ export default function ProblemsWithHardWater() {
               animation="zoom"
               delay={idx * 90}
               duration={600}
+              className="h-full"
             >
               <div
                 onClick={() => setSelectedProblem(problem)}
-                className={`group relative bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl hover-lift transition-all duration-300 cursor-pointer overflow-hidden flex flex-col ${problem.themeClass.glow}`}
+                className={`group relative bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl hover-lift transition-all duration-300 cursor-pointer overflow-hidden flex flex-col h-full ${problem.themeClass.glow}`}
                 role="button"
                 tabIndex={0}
                 onKeyDown={(e) => {
@@ -92,12 +93,12 @@ export default function ProblemsWithHardWater() {
                 }}
                 aria-label={`View details about ${problem.title}`}
               >
-                {/* Exact Card Graphic Image */}
-                <div className="relative w-full overflow-hidden bg-white">
+                {/* Problem Photo */}
+                <div className="relative w-full aspect-square overflow-hidden bg-white">
                   <img
                     src={problem.cardImage}
                     alt={problem.title}
-                    className="w-full h-auto block object-cover transform group-hover:scale-[1.02] transition-transform duration-300 ease-out"
+                    className="w-full h-full block object-cover transform group-hover:scale-[1.02] transition-transform duration-300 ease-out"
                     loading="lazy"
                   />
                   
@@ -110,14 +111,11 @@ export default function ProblemsWithHardWater() {
                   </div>
                 </div>
 
-                {/* Mobile / Screen-reader Accessible Label */}
-                <div className="sr-only">
-                  <h3>{problem.title}</h3>
-                  <ul>
-                    {problem.points.map((pt, i) => (
-                      <li key={i}>{pt}</li>
-                    ))}
-                  </ul>
+                {/* Problem Name */}
+                <div className="flex-1 flex items-center justify-center px-3 py-3 sm:py-4 border-t border-slate-100">
+                  <h3 className="text-sm sm:text-base xl:text-lg font-black text-[#081C3B] text-center leading-snug">
+                    {problem.title}
+                  </h3>
                 </div>
               </div>
             </AnimatedSection>

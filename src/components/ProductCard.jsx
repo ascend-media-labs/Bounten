@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ShieldCheck, Zap, Check, CheckCircle2 } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
+import ImageSlider from './ImageSlider';
+import { PRO_SLIDES } from '../data/products';
 import { formatINR, openProductEnquiry } from '../utils/whatsapp';
 
 export default function ProductCard({ product }) {
@@ -10,17 +12,21 @@ export default function ProductCard({ product }) {
 
   return (
     <div className="group bg-white rounded-2xl border border-slate-200/90 hover:border-sky-400 hover:shadow-[0_0_25px_rgba(2,132,199,0.3),0_15px_30px_-5px_rgba(8,28,59,0.12)] hover-lift shine-sweep shadow-xs transition-all duration-400 flex flex-col overflow-hidden relative">
-      {/* Product Image Section: Clean, Full Display, Seamless Fit */}
-      <div className="relative aspect-square sm:h-72 p-3 sm:p-4 flex items-center justify-center bg-white overflow-hidden">
-        <Link to={`/products/${product.id}`} className="w-full h-full flex items-center justify-center">
-          <img
-            src={product.image}
-            alt={product.name}
-            className="w-full h-full object-contain transition-transform duration-300"
-            loading="lazy"
-          />
-        </Link>
-      </div>
+      {/* Product Image Section: Slideshow for Zoftner Pro, single photo otherwise */}
+      {product.category === 'Zoftner Pro' ? (
+        <ImageSlider images={PRO_SLIDES} alt={product.name} to={`/products/${product.id}`} />
+      ) : (
+        <div className="relative aspect-square sm:h-72 p-3 sm:p-4 flex items-center justify-center bg-white overflow-hidden">
+          <Link to={`/products/${product.id}`} className="w-full h-full flex items-center justify-center">
+            <img
+              src={product.image}
+              alt={product.name}
+              className="w-full h-full object-contain transition-transform duration-300"
+              loading="lazy"
+            />
+          </Link>
+        </div>
+      )}
 
       {/* Card Content Section */}
       <div className="p-5 flex-1 flex flex-col justify-between space-y-4">

@@ -3,7 +3,7 @@ export const HARD_WATER_PROBLEMS = [
     id: "hair-fall-skin",
     title: "Hair Fall & Skin Problems",
     category: "Personal Wellness & Skin Health",
-    cardImage: "/images/problems/card_hair_fall_rounded.png",
+    cardImage: "/images/problems/problem_hair_fall.jpg",
     accentColor: "sky",
     themeClass: {
       badge: "bg-sky-50 text-sky-700 border-sky-200",
@@ -40,7 +40,7 @@ export const HARD_WATER_PROBLEMS = [
     id: "scaling-taps-showers",
     title: "Scaling & Build-up on Taps, Showers & Floors",
     category: "Bathroom Fixtures & Surface Protection",
-    cardImage: "/images/problems/card_scaling_rounded.png",
+    cardImage: "/images/problems/problem_scaling.jpg",
     accentColor: "emerald",
     themeClass: {
       badge: "bg-emerald-50 text-emerald-700 border-emerald-200",
@@ -77,7 +77,7 @@ export const HARD_WATER_PROBLEMS = [
     id: "household-appliances",
     title: "Impact on Household Appliances",
     category: "Appliance Longevity & Energy Efficiency",
-    cardImage: "/images/problems/card_appliances_rounded.png",
+    cardImage: "/images/problems/problem_appliances.jpg",
     accentColor: "amber",
     themeClass: {
       badge: "bg-amber-50 text-amber-700 border-amber-200",
@@ -114,7 +114,7 @@ export const HARD_WATER_PROBLEMS = [
     id: "laundry-cleaning",
     title: "Laundry & Cleaning",
     category: "Fabric Care & Detergent Savings",
-    cardImage: "/images/problems/card_laundry_rounded.png",
+    cardImage: "/images/problems/problem_laundry.jpg",
     accentColor: "purple",
     themeClass: {
       badge: "bg-purple-50 text-purple-700 border-purple-200",

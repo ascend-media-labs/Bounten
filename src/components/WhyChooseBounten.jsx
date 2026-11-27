@@ -1,124 +1,73 @@
 import React from 'react';
 import AnimatedSection from './AnimatedSection';
 
-export default function WhyChooseBounten() {
-  const badges = [
-    {
-      id: 'salt',
-      image: '/images/problems/badge_no_salt.png',
-      alt: 'No Salt Required',
-      label: 'Salt',
-      isStacked: false,
-    },
-    {
-      id: 'resin',
-      image: '/images/problems/badge_no_resin.png',
-      alt: 'No Resin Required',
-      label: 'Resin',
-      isStacked: false,
-    },
-    {
-      id: 'backwash',
-      image: '/images/problems/badge_no_backwash.png',
-      alt: 'No Backwash Required',
-      labelTop: 'Backwash',
-      labelBottom: 'Required',
-      isStacked: true,
-    },
-  ];
+const ITEMS = [
+  { id: 'salt', image: '/images/problems/badge_no_salt.png', label: 'Salt', note: 'No salt bags or refills' },
+  { id: 'resin', image: '/images/problems/badge_no_resin.png', label: 'Resin', note: 'No resin to replace' },
+  { id: 'backwash', image: '/images/problems/badge_no_backwash.png', label: 'Backwash', note: 'No backwash required' }
+];
 
+export default function WhyChooseBounten() {
   return (
     <section id="about" className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12">
       <AnimatedSection animation="fade-up" duration={700}>
-        <div className="relative rounded-3xl bg-gradient-to-r from-[#00275c] via-[#004a94] to-[#006bb5] border border-sky-400/30 shadow-xl shadow-[#00275c]/25 overflow-hidden">
-          
-          {/* Bottom Water Wave Splash Effect - Silky Smooth Fade */}
-          <div className="absolute inset-x-0 bottom-0 h-20 sm:h-24 md:h-28 pointer-events-none select-none overflow-hidden z-0">
-            <img
-              src="/images/problems/water_wave_faded_2x.png"
-              alt="Water Wave"
-              className="w-full h-full object-cover object-bottom opacity-90 mix-blend-screen"
-            />
-          </div>
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#050d1f] via-[#0a2248] to-[#0b3a70] border border-white/10 shadow-xl shadow-[#00275c]/20">
 
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-center p-5 sm:p-6 lg:p-7 xl:p-8 gap-5 lg:gap-6">
-            
-            {/* Left Content Column */}
-            <div className="lg:col-span-6 xl:col-span-7 space-y-2.5 sm:space-y-3.5">
-              
-              {/* Header with Official BOUNTEN Logo & Title */}
-              <div className="flex items-center gap-3 sm:gap-4 md:gap-5 flex-wrap sm:flex-nowrap">
-                <div className="bg-white px-3 sm:px-3.5 py-1.5 rounded-xl shadow-md inline-flex items-center flex-shrink-0">
-                  <img
-                    src="/images/bounten_official_logo.png"
-                    alt="BOUNTEN"
-                    className="h-6 sm:h-7 md:h-8 w-auto object-contain"
-                  />
-                </div>
-                <div className="hidden sm:block w-[1.5px] h-9 sm:h-10 bg-white/40 flex-shrink-0" />
-                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[30px] font-black tracking-tight leading-tight">
-                  <span className="text-white block">Why Choose</span>
-                  <span className="text-[#38bdf8] block">Bounten Water Softeners?</span>
-                </h2>
-              </div>
+          {/* Soft light accents */}
+          <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-sky-300/80 to-transparent" />
+          <div className="absolute -top-32 right-1/4 w-96 h-72 rounded-full bg-sky-400/20 blur-3xl pointer-events-none" />
 
-              {/* Cyan Accent Line */}
-              <div className="w-12 h-1 bg-[#38bdf8] rounded-full"></div>
+          <div className="relative grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-8 p-5 sm:p-7 lg:p-8">
 
-              {/* Descriptive Paragraphs */}
-              <div className="space-y-3 pt-1 text-white/95 text-xs sm:text-sm md:text-[15px] font-normal leading-relaxed max-w-2xl">
-                <p>
-                  Powered by advanced electrolysis technology, Bounten helps combat hard-water scaling without salt, resin or added chemicals.
-                </p>
-                <p>
-                  It helps protect pipes and appliances, reduce scale deposits, improve cleaning efficiency and support better hair and skin care.
-                </p>
-              </div>
-
+            {/* Heading & description */}
+            <div className="lg:col-span-5 space-y-3">
+              <span className="block text-[11px] font-black uppercase tracking-[0.25em] text-sky-300">
+                The Bounten Difference
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-black tracking-tight leading-tight text-white">
+                Why Choose{' '}
+                <span className="bg-gradient-to-r from-sky-300 to-cyan-200 bg-clip-text text-transparent">
+                  Bounten Water Softeners?
+                </span>
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                Powered by advanced electrolysis technology, Bounten helps combat hard-water scaling without salt, resin or added chemicals. It helps protect pipes and appliances, reduce scale deposits, improve cleaning efficiency and support better hair and skin care.
+              </p>
             </div>
 
-            {/* Right Badges Column (3 Circular Prohibitions) */}
-            <div className="lg:col-span-6 xl:col-span-5 flex items-end justify-center lg:justify-end gap-3.5 sm:gap-5 md:gap-6 pb-2">
-              {badges.map((badge) => (
+            {/* 3 "NO" tiles */}
+            <div className="lg:col-span-7 grid grid-cols-3 gap-2.5 sm:gap-4">
+              {ITEMS.map(({ id, image, label, note }) => (
                 <div
-                  key={badge.id}
-                  className="flex flex-col items-center gap-2.5 sm:gap-3 group"
+                  key={id}
+                  className="group flex flex-col items-center text-center rounded-2xl bg-white/[0.06] border border-white/10 backdrop-blur-sm px-2 py-5 sm:py-6 hover:bg-white/[0.1] hover:border-sky-300/40 hover-lift transition-all duration-300"
                 >
-                  {/* Circular Badge - Seamless Edge-to-Edge Fit (No bubble gap) */}
-                  <div className="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full shadow-lg border-2 border-white overflow-hidden flex items-center justify-center transform group-hover:scale-105 transition-transform duration-300 bg-white">
+                  {/* Product photo */}
+                  <div className="w-20 h-20 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-white ring-4 ring-white/15 shadow-lg shadow-black/30 group-hover:scale-105 transition-transform duration-300">
                     <img
-                      src={badge.image}
-                      alt={badge.alt}
+                      src={image}
+                      alt={`No ${label}`}
                       className="w-full h-full object-cover select-none"
                       loading="lazy"
                     />
                   </div>
 
-                  {/* NO Label Pill Badge */}
-                  <div className="bg-white rounded-full px-3 sm:px-4 py-1 sm:py-1.5 shadow-md flex items-center gap-1.5 border border-slate-100 flex-shrink-0 transform group-hover:translate-y-[-2px] transition-transform">
-                    <span className="bg-[#0070cc] text-white text-[10px] sm:text-xs font-black px-1.5 py-0.5 rounded-full tracking-wider flex-shrink-0">
-                      NO
-                    </span>
-                    {badge.isStacked ? (
-                      <div className="text-[#081C3B] font-extrabold text-[10px] sm:text-xs leading-tight text-left">
-                        <div>{badge.labelTop}</div>
-                        <div>{badge.labelBottom}</div>
-                      </div>
-                    ) : (
-                      <span className="text-[#081C3B] font-extrabold text-xs sm:text-sm">
-                        {badge.label}
-                      </span>
-                    )}
-                  </div>
+                  <span className="mt-3.5 text-[10px] font-black uppercase tracking-[0.3em] text-sky-300">
+                    No
+                  </span>
+                  <h3 className="text-sm sm:text-xl font-black text-white tracking-tight">
+                    {label}
+                  </h3>
+                  <p className="mt-1 text-[10px] sm:text-xs text-slate-400 leading-snug">
+                    {note}
+                  </p>
                 </div>
               ))}
             </div>
 
           </div>
-
         </div>
       </AnimatedSection>
     </section>
   );
 }
-
