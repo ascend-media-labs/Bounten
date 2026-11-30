@@ -278,10 +278,10 @@ export default function Home() {
     <div className="space-y-4 sm:space-y-5 lg:space-y-6 pb-4 sm:pb-6 overflow-hidden">
       
       {/* 1. HERO SECTION WITH BACKGROUND CAROUSEL - id="home" */}
-      <section id="home" className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 relative overflow-hidden bg-slate-50 py-4 sm:py-6 lg:py-8 min-h-[400px] sm:min-h-[440px] lg:min-h-[480px] xl:min-h-[500px] flex items-center border-b border-slate-100">
+      <section id="home" className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 relative overflow-hidden bg-slate-50 pb-4 sm:py-6 lg:py-8 sm:min-h-[440px] lg:min-h-[480px] xl:min-h-[500px] flex flex-col items-stretch justify-center sm:flex-row sm:items-center sm:justify-start border-b border-slate-100">
         
         {/* RIGHT-TO-LEFT SLIDING BACKGROUND CAROUSEL */}
-        <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
+        <div className="relative w-full h-[360px] sm:h-auto sm:absolute sm:inset-0 overflow-hidden pointer-events-none z-0">
           <div
             className="flex w-full h-full transition-transform duration-1000 ease-in-out"
             style={{ transform: `translateX(-${heroSlide * 100}%)` }}
@@ -292,14 +292,14 @@ export default function Home() {
                 <img
                   src={slide.image}
                   alt=""
-                  className="absolute inset-0 w-full h-full object-cover object-left pointer-events-none"
+                  className="absolute inset-0 w-full h-full object-cover object-[70%_center] sm:object-left pointer-events-none"
                   aria-hidden="true"
                 />
                 {/* Main full-length crisp image - Faded smoothly on the left edge to eliminate hard vertical seam line */}
                 <img
                   src={slide.image}
                   alt={slide.alt}
-                  className="h-full w-auto max-w-none object-contain relative z-1 ml-auto"
+                  className="max-sm:hidden h-full w-auto max-w-none object-contain relative z-1 ml-auto"
                   style={{
                     WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 160px, black 100%)',
                     maskImage: 'linear-gradient(to right, transparent 0%, black 160px, black 100%)'
@@ -312,39 +312,37 @@ export default function Home() {
           {/* Transparent Gradient Overlays for Text Readability */}
           {/* Desktop: Soft light mist on the left for crisp text contrast, transparent on center and right */}
           <div className="hidden sm:block absolute inset-0 bg-gradient-to-r from-white/75 via-white/35 to-transparent pointer-events-none z-10" />
-          {/* Mobile: Light transparent tint so images are clearly visible without heavy whiteout */}
-          <div className="sm:hidden absolute inset-0 bg-white/30 pointer-events-none z-10" />
           {/* Delicate bottom edge blend */}
           <div className="absolute bottom-0 inset-x-0 h-6 sm:h-8 bg-gradient-to-t from-white/20 to-transparent pointer-events-none z-10" />
         </div>
 
-        {/* Content Container (Positioned to the Left to Keep Cabinet Clear) */}
-        <div className="w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 relative z-10">
+        {/* Content: below the photo on mobile, on the left over the photo on larger screens */}
+        <div className="w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 pt-3 sm:pt-0 relative z-10">
           <div className="max-w-md sm:max-w-lg lg:max-w-[560px] xl:max-w-[620px] 2xl:max-w-[680px] space-y-2 sm:space-y-3 lg:space-y-3.5 text-left">
             <AnimatedSection animation="fade-right" duration={700}>
               {/* Trust Tag with animated pulse */}
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 bg-white/95 backdrop-blur-md border border-sky-200/90 text-[#081C3B] font-bold text-[9px] sm:text-[11px] uppercase tracking-wider py-0.5 sm:py-1 px-2.5 sm:px-3 rounded-full shadow-xs hover:border-sky-400 transition-colors">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 bg-white/95 backdrop-blur-md border border-sky-200/90 text-[#081C3B] font-bold max-sm:font-normal text-[9px] sm:text-[11px] uppercase tracking-wider py-0.5 sm:py-1 px-2.5 sm:px-3 rounded-full shadow-xs hover:border-sky-400 transition-colors">
                 <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                <span className="text-sky-900 font-extrabold">Next-Gen Electrolysis</span>
+                <span className="text-sky-900 font-extrabold max-sm:font-normal">Next-Gen Electrolysis</span>
                 <span className="text-slate-300">•</span>
-                <span className="text-slate-900 font-bold">100% Salt-Free & Chemical-Free</span>
+                <span className="text-slate-900 font-bold max-sm:font-normal">100% Salt-Free & Chemical-Free</span>
               </div>
             </AnimatedSection>
 
             {/* Main Headline */}
             <AnimatedSection animation="fade-right" delay={100} duration={800}>
-              <h1 className="text-xl sm:text-3xl md:text-[36px] lg:text-[40px] font-black text-slate-950 tracking-tight leading-[1.18] drop-shadow-[0_1px_1px_rgba(255,255,255,0.7)]">
+              <h1 className="text-xl sm:text-3xl md:text-[36px] lg:text-[40px] font-black max-sm:font-normal text-slate-950 tracking-tight leading-[1.18] drop-shadow-[0_1px_1px_rgba(255,255,255,0.7)]">
                 Advanced Salt-Free <br className="hidden sm:inline" />
                 <span className="bg-gradient-to-r from-[#004e8c] to-[#041226] bg-clip-text text-transparent">
                   Water Softeners
                 </span>
-                <span className="block text-xs sm:text-base md:text-lg lg:text-[20px] font-black text-slate-950 mt-1 sm:mt-1.5">
+                <span className="block text-xs sm:text-base md:text-lg lg:text-[20px] font-black max-sm:font-normal text-slate-950 mt-1 sm:mt-1.5">
                   Pure, Scale-Free Living for Homes & Businesses
                 </span>
               </h1>
 
               {/* Subtitle / Value proposition */}
-              <p className="mt-1 sm:mt-1.5 text-[10px] sm:text-xs md:text-sm font-bold text-slate-900 drop-shadow-[0_1px_1px_rgba(255,255,255,0.8)]">
+              <p className="mt-1 sm:mt-1.5 text-[10px] sm:text-xs md:text-sm font-bold max-sm:font-normal text-slate-900 drop-shadow-[0_1px_1px_rgba(255,255,255,0.8)]">
                 One Smart Solution. Zero Maintenance. Better Water for Everyday Living.
               </p>
             </AnimatedSection>
@@ -355,7 +353,7 @@ export default function Home() {
                 <div className="grid grid-cols-2 sm:flex sm:items-center gap-2 sm:gap-3">
                   <Link
                     to="/solutions"
-                    className="btn-press inline-flex items-center justify-center gap-1 sm:gap-2 bg-[#081C3B] hover:bg-[#0B2447] text-white px-2.5 sm:px-6 py-2 sm:py-3 rounded-xl font-bold text-[11px] sm:text-sm shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all group whitespace-nowrap"
+                    className="btn-press inline-flex items-center justify-center gap-1 sm:gap-2 bg-[#081C3B] hover:bg-[#0B2447] text-white px-2.5 sm:px-6 py-2 sm:py-3 rounded-xl font-bold max-sm:font-normal text-[11px] sm:text-sm shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all group whitespace-nowrap"
                   >
                     <span>Explore Solutions</span>
                     <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 transform group-hover:translate-x-1 transition-transform" />
@@ -363,7 +361,7 @@ export default function Home() {
 
                   <Link
                     to="/products"
-                    className="btn-press inline-flex items-center justify-center gap-1 sm:gap-2 bg-white hover:bg-sky-50/80 text-[#081C3B] border border-slate-200 hover:border-sky-300 px-2.5 sm:px-5 py-2 sm:py-3 rounded-xl font-bold text-[11px] sm:text-sm shadow-xs transition-all whitespace-nowrap"
+                    className="btn-press inline-flex items-center justify-center gap-1 sm:gap-2 bg-white hover:bg-sky-50/80 text-[#081C3B] border border-slate-200 hover:border-sky-300 px-2.5 sm:px-5 py-2 sm:py-3 rounded-xl font-bold max-sm:font-normal text-[11px] sm:text-sm shadow-xs transition-all whitespace-nowrap"
                   >
                     <span>View Products ({PRODUCTS_DATA.length})</span>
                   </Link>
@@ -371,7 +369,7 @@ export default function Home() {
 
                 <button
                   onClick={openGeneralEnquiry}
-                  className="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-3.5 sm:px-5 py-2 sm:py-3 rounded-xl font-bold text-xs sm:text-sm shadow-md hover:shadow-xl transition-all"
+                  className="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-1.5 sm:gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-3.5 sm:px-5 py-2 sm:py-3 rounded-xl font-bold max-sm:font-normal text-xs sm:text-sm shadow-md hover:shadow-xl transition-all"
                 >
                   <WhatsAppIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white" />
                   <span>Consult Expert</span>
@@ -382,7 +380,7 @@ export default function Home() {
         </div>
 
         {/* Carousel Slide Indicator Dots */}
-        <div className="absolute bottom-2 sm:bottom-4 right-3 sm:right-8 z-20 flex items-center gap-1.5 sm:gap-2">
+        <div className="absolute top-[calc(360px-1.25rem)] sm:top-auto sm:bottom-4 right-3 sm:right-8 z-20 flex items-center gap-1.5 sm:gap-2">
           {HERO_SLIDES.map((_, idx) => (
             <button
               key={idx}
