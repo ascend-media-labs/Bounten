@@ -45,7 +45,7 @@ export default function ProblemsWithHardWater() {
       id="problems"
       className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 relative"
     >
-      <div className="relative rounded-3xl bg-gradient-to-b from-white via-sky-50/20 to-white p-4 sm:p-5 md:p-6 border border-slate-200/80 shadow-xs overflow-hidden">
+      <div className="relative rounded-3xl bg-gradient-to-b from-white via-sky-50/20 to-white p-4 sm:p-6 md:p-8 lg:px-12 border border-slate-200/80 shadow-xs overflow-hidden">
         
         {/* Section Header */}
         <AnimatedSection animation="fade-up" duration={700}>
@@ -62,7 +62,7 @@ export default function ProblemsWithHardWater() {
         </AnimatedSection>
 
         {/* 4 Problems Cards Grid */}
-        <div className="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-10">
           {HARD_WATER_PROBLEMS.map((problem, idx) => (
             <AnimatedSection
               key={problem.id}

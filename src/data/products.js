@@ -23,10 +23,12 @@ export const QUICK_FIX_SLIDES = [
 ];
 
 export const PRO_SLIDES = [
-  "/images/products/pro-slides/rooftop-closed.jpg",
-  "/images/products/pro-slides/rooftop-open.jpg",
-  "/images/products/pro-slides/poolside.jpg",
-  "/images/products/pro-slides/mall.jpg"
+  '/images/products/pro-slides/pro-6.jpg',
+  '/images/products/pro-slides/pro-5.jpg',
+  '/images/products/pro-slides/pro-4.jpg',
+  '/images/products/pro-slides/pro-3.jpg',
+  '/images/products/pro-slides/pro-2.jpg',
+  '/images/products/pro-slides/pro-1.jpg'
 ];
 
 export const PRODUCT_HIGHLIGHTS = {
@@ -406,7 +408,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 46,
     "popularity": 96,
     "dateAdded": "2024-03-01",
-    "image": "/images/products/zoftnor-pro-w1.png",
+    "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Professional-grade 1,000 LPH electrolysis conditioning system with integrated Bag Filter for 1-2 BHK apartments and small villas.",
     "description": "Zoftner Pro W1 is an advanced salt-free, resin-free, chemical-free whole-property water softener featuring an integrated high-efficiency bag filter. It combines pre-stage physical particulate removal with 18-level electrolysis technology, restructuring hard minerals into harmless Aragonite micro-crystals that will not adhere to pipes, geysers, or bathroom fixtures.",
     "specifications": [
@@ -502,7 +504,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 52,
     "popularity": 98,
     "dateAdded": "2024-03-05",
-    "image": "/images/products/zoftnor-pro-w2.png",
+    "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "High-capacity 2,000 LPH electrolysis conditioning system with Bag Filter for 2-3 BHK homes and independent duplexes.",
     "description": "The Zoftner Pro W2 delivers 2,000 LPH continuous conditioned water with an extended 600mm Iridium MMO anode and a heavy-duty integrated bag filter. Engineered for high-flow multi-bathroom households, it stops scale build-up while removing rust, silt, and sediment without salt bags or water wastage.",
     "specifications": [
@@ -598,7 +600,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 88,
     "popularity": 100,
     "dateAdded": "2024-03-05",
-    "image": "/images/products/zoftnor-max-w2.png",
+    "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Best-selling 2,000 LPH whole-property water softener with Bag Filter for 2-3 BHK homes and independent duplexes.",
     "description": "Bounten's flagship Zoftner Pro Max W2 delivers 2,000 Litres Per Hour of scale-free water backed by an industrial-grade bag filter. It provides comprehensive scale prevention for multi-bathroom homes, geysers, washing machines, and luxury shower fittings without requiring salt bags or chemical regenerants.",
     "specifications": [
@@ -690,7 +692,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 47,
     "popularity": 91,
     "dateAdded": "2024-03-12",
-    "image": "/images/products/zoftnor-max-w3.png",
+    "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Robust 3,000 LPH water conditioning system with Bag Filter for large 3-4 BHK luxury villas and joint family homes.",
     "description": "Zoftner Pro Max W3 delivers 3,000 LPH of conditioned water with an included bag filter to support large residences with multiple rain showers, high-flow diverters, and solar water heaters. It guarantees clean, scale-free water across all household pipelines with zero salt and zero chemicals.",
     "specifications": [
@@ -782,7 +784,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 39,
     "popularity": 88,
     "dateAdded": "2024-03-18",
-    "image": "/images/products/zoftnor-max-w4.png",
+    "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Heavy-duty 4,000 LPH water softener with Bag Filter for grand villas, multi-family homes, and boutique commercial spaces.",
     "description": "The Zoftner Pro Max W4 handles 4,000 Litres Per Hour with an industrial bag filtration assembly. It is engineered for large multi-story estates, commercial kitchens, clinics, and boutique hotels requiring uninterrupted high-volume scale protection without salt maintenance.",
     "specifications": [
@@ -874,7 +876,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 31,
     "popularity": 89,
     "dateAdded": "2024-03-25",
-    "image": "/images/products/zoftnor-max-w6.png",
+    "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Ultra-capacity 6,000 LPH commercial water softener with Bag Filter for apartment societies, hospitals, and resorts.",
     "description": "The peak model of the Pro series, Zoftner Pro Max W6 delivers an ultra-high 6,000 Litres Per Hour flow capacity accompanied by high-volume bag filtration. It conditions water for entire residential towers, hospital facilities, commercial laundry plants, and luxury resorts with zero salt bags and zero backwash wastewater.",
     "specifications": [

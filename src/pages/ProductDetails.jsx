@@ -17,7 +17,7 @@ import {
   Plus,
   Minus
 } from 'lucide-react';
-import { PRODUCTS_DATA, PRODUCT_HIGHLIGHTS, QUICK_FIX_SLIDES } from '../data/products';
+import { PRODUCTS_DATA, PRODUCT_HIGHLIGHTS, PRO_SLIDES, QUICK_FIX_SLIDES } from '../data/products';
 import ImageSlider from '../components/ImageSlider';
 import ProductCard from '../components/ProductCard';
 import AnimatedSection from '../components/AnimatedSection';
@@ -98,25 +98,15 @@ export default function ProductDetails() {
 
             {/* Left: Product Image & Badges (5 cols) */}
             <div className="lg:col-span-5 space-y-3">
-              {product.category === 'Zoftner Quick Fix' ? (
-                <div className="rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs">
-                  <ImageSlider
-                    key={product.id}
-                    images={QUICK_FIX_SLIDES}
-                    fit="contain"
-                    alt={product.name}
-                    to={`/products/${product.id}`}
-                  />
-                </div>
-              ) : (
-                <div className="relative w-full aspect-square rounded-2xl bg-white border border-slate-200/90 p-2 sm:p-3 flex items-center justify-center overflow-hidden group shadow-xs">
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
-                  />
-                </div>
-              )}
+              <div className="rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs">
+                <ImageSlider
+                  key={product.id}
+                  images={product.category === 'Zoftner Pro' ? PRO_SLIDES : QUICK_FIX_SLIDES}
+                  fit={product.category === 'Zoftner Pro' ? 'cover' : 'contain'}
+                  alt={product.name}
+                  to={`/products/${product.id}`}
+                />
+              </div>
 
               {/* Quality Seals Row */}
               <div className="grid grid-cols-3 gap-2 text-center text-slate-600 text-[10px] sm:text-[11px] font-semibold">
