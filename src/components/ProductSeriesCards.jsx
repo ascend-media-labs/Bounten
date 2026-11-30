@@ -44,7 +44,7 @@ const SERIES = [
     eyebrow: 'Without Bag Filter',
     tagline: 'All models come without a bag filter.',
     description:
-      'Streamlined, compact electrolytic conditioners and appliance descalers designed for direct inline plumbing connections where pre-filtration is already present.',
+      'Streamlined, compact electrolytic conditioners designed for direct inline plumbing connections where pre-filtration is already present.',
     to: '/products?cat=Zoftner+Quick+Fix',
     features: [
       { icon: Link2, label: 'Direct Inline Setup' },

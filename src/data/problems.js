@@ -34,7 +34,7 @@ export const HARD_WATER_PROBLEMS = [
     ],
     scientificCause: "Dissolved calcium (Ca²⁺) and magnesium (Mg²⁺) ions chemically neutralize soap surfactants, preventing clean rinsing and bonding directly to human hair keratin and skin cells.",
     bountenSolution: "Bounten's non-chemical Zoftner transforms aggressive calcite crystals into microscopic, non-adherent aragonite via electrolytic frequency conditioning. Zero salt, zero chemicals, and 100% healthy drinking minerals retained. Your bathing water immediately feels silky, soaps lather effortlessly, skin remains moisturized, and hair recovers its natural softness and shine.",
-    recommendedModels: "Zoftner Pro W1 / W2 or Zoftner Quick Fix W1 / W2",
+    recommendedModels: "Zoftnor Pro W1 / W2 or Zoftnor Quick Fix Q1 / Q2",
     whatsappMessage: "Hi Bounten Team, I am experiencing hair fall and skin dryness issues due to hard water at my home. Please recommend the best Zoftner water softener system."
   },
   {
@@ -72,7 +72,7 @@ export const HARD_WATER_PROBLEMS = [
     ],
     scientificCause: "Calcium bicarbonate dissolved in hard groundwater decomposes into insoluble calcium carbonate (calcite) upon contact with air and pressure drops, bonding tenaciously to smooth surfaces.",
     bountenSolution: "Bounten electrolytic conditioning prevents mineral adhesion permanently. Calcite ions are molecularly altered into silky aragonite that glides off fixtures without bonding. Existing light scale softens and washes away over time, leaving chrome fittings spotless, shower nozzles free-flowing, and shower glass crystal clear with simple wiping.",
-    recommendedModels: "Zoftner Pro W2 / W3 or Zoftner Quick Fix W2 / W3",
+    recommendedModels: "Zoftnor Pro W2 / W4 or Zoftnor Quick Fix Q2 / Q3",
     whatsappMessage: "Hi Bounten Team, I have severe limescale stains on taps, tiles, and shower glass. Can you please guide me on a whole-property Zoftner installation?"
   },
   {
@@ -110,7 +110,7 @@ export const HARD_WATER_PROBLEMS = [
     ],
     scientificCause: "Heat acts as a catalyst that accelerates calcium precipitation. Mineral scale has 30x lower thermal conductivity than metal, drastically reducing heating efficiency and escalating power consumption.",
     bountenSolution: "Bounten Zoftner maintains complete thermal transfer efficiency across heating coils and pipes. By preventing crystalline bonding, appliances run at factory efficiency, electricity consumption drops back to optimal levels, and appliance lifespan is extended by 5 to 10+ years without any salt replenishment or filter replacements.",
-    recommendedModels: "Zoftner Pro W2 / W3 / W4 or Zoftner Quick Fix W2 / W3",
+    recommendedModels: "Zoftnor Pro W2 / W4 / W5 or Zoftnor Quick Fix Q2 / Q3",
     whatsappMessage: "Hi Bounten Team, My geyser heating elements and washing machine are getting damaged by hard water. Please share suitable Bounten Zoftner models for my home."
   },
   {
@@ -148,7 +148,7 @@ export const HARD_WATER_PROBLEMS = [
     ],
     scientificCause: "Calcium and magnesium bind chemically with anionic cleaning agents, creating insoluble calcium stearate curds that entrap dirt within textile weaves instead of floating it away.",
     bountenSolution: "Bounten conditioned water enables detergents to dissolve 100% efficiently, generating rich, active suds with 35% less detergent. Clothes rinse spotlessly clean, feel naturally soft and plush without chemical softeners, and retain their vibrant original colors wash after wash.",
-    recommendedModels: "Zoftner Pro W1 / W2 or Zoftner Quick Fix W1 / W2",
+    recommendedModels: "Zoftnor Pro W1 / W2 or Zoftnor Quick Fix Q1 / Q2",
     whatsappMessage: "Hi Bounten Team, My clothes and towels feel rough and stiff with hard water stains. Which Bounten Zoftner system do you recommend for laundry and home water?"
   }
 ];

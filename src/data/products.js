@@ -111,288 +111,6 @@ export const PRODUCT_HIGHLIGHTS = {
 
 export const PRODUCTS_DATA = [
   {
-    "id": "zoftner-quick-fix-descaler",
-    "aliases": [
-      "descaler"
-    ],
-    "name": "Descaler",
-    "slug": "zoftner-quick-fix-descaler",
-    "category": "Zoftner Quick Fix",
-    "hasBagFilter": false,
-    "filterNote": "Without Bag Filter (Inline Appliance Descaler)",
-    "price": 2748,
-    "originalPrice": 3499,
-    "rating": 4.8,
-    "reviewsCount": 38,
-    "popularity": 92,
-    "dateAdded": "2024-01-15",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
-    "shortDescription": "Compact inline descaling device without bag filter for geysers, washing machines, and household inlet pipelines.",
-    "description": "Bounten’s Descaler helps prevent limescale formation caused by hard water on tiles, taps, pipes, and other household appliances. You can choose from two variants (the ¾-inch Descaler and the 1-inch Descaler) based on your requirements. Both of the variants gradually remove the existing scaling over a period of time, and prevents future scaling also.",
-    "otherDetails": [
-      "We at Bounten, are on a mission to eliminate hard water problems from your everyday life. And owing to this philosophy, we have grown into one of the most reliable brands in the water treatment industry. We engineer our products with cutting-edge technology making them smart, efficient, and eco-friendly, and having the capability to tackle a vast variety of hard water problems.",
-      "Bounten’s Descaler helps prevent limescale formation caused by hard water on tiles, taps, pipes, and other household appliances. You can choose from two variants ( the ¾ the inch Descaler and the 1-inch Descaler) based on your requirements. Both of the variants gradually remove the existing scaling over a period of time. And prevents future scaling also.",
-      "Along with being unsightly and hard to clean, limescale formation can also lead to rusty and blocked plumbing pipes which can seriously impair the working of your plumbing and heating systems including geysers, showers, taps, pipes, etc.",
-      "Installing Bounten’s Descaler will help you deal with all these problems by giving you the following benefits:\n• Reduced blockages in plumbing pipes\n• Reduced maintenance costs of home appliances\n• Improved efficiency in home appliances\n• Scale-free home appliances\n• Increase the lifespan of home appliances\n\nGet yourself the all-new Descaler and get rid of scaling on a large scale."
-    ],
-    "specifications": [
-      {
-        "label": "Material",
-        "value": "Stainless Steel"
-      },
-      {
-        "label": "Capacity (LPH)",
-        "value": "1500 LPH"
-      },
-      {
-        "label": "Usage/Application",
-        "value": "domestical"
-      },
-      {
-        "label": "Automation Grade",
-        "value": "Manual"
-      },
-      {
-        "label": "Water Source",
-        "value": "Salt Water"
-      },
-      {
-        "label": "Softener Tank Type",
-        "value": "Vertical"
-      },
-      {
-        "label": "Color",
-        "value": "Silver"
-      },
-      {
-        "label": "Availability",
-        "value": "In Stock"
-      },
-      {
-        "label": "Variants / Connection Size",
-        "value": "3/4 inch & 1 inch standard threaded"
-      },
-      {
-        "label": "Technology",
-        "value": "Physical Hydrodynamic Descaling (Resin-Free | Salt-Free | Chemical-Free)"
-      },
-      {
-        "label": "Water TDS Compatibility",
-        "value": "Works with input TDS up to 1,999 ppm"
-      },
-      {
-        "label": "Cabinet / Body Warranty",
-        "value": "1-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Core Element Warranty",
-        "value": "5-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Certifications",
-        "value": "ISO 9001, ISO 14001"
-      }
-    ],
-    "features": [
-      "Reduced blockages in plumbing pipes",
-      "Reduced maintenance costs of home appliances",
-      "Improved efficiency in home appliances",
-      "Scale-free home appliances",
-      "Increase the lifespan of home appliances",
-      "Get yourself the all-new Descaler and get rid of scaling on a large scale",
-      "Available in two variants: ¾-inch and 1-inch based on requirements",
-      "Gradually removes existing scaling over time and prevents future scaling",
-      "Inline installation without bag filter — fits directly before appliances",
-      "Resin-Free | Salt-Free | Chemical-Free eco-friendly operation"
-    ],
-    "applications": [
-      "Geysers & Water Heaters",
-      "Automatic Washing Machines",
-      "Bathroom Showers & Faucets",
-      "Kitchen Dishwashers & Sinks"
-    ]
-  },
-  {
-    "id": "zoftner-quick-fix-mini",
-    "aliases": [
-      "mini-zoftnor"
-    ],
-    "name": "Mini zoftnor",
-    "slug": "zoftner-quick-fix-mini",
-    "category": "Zoftner Quick Fix",
-    "hasBagFilter": false,
-    "filterNote": "Without Bag Filter (Shower & Tap Point-of-Use)",
-    "price": 3848,
-    "originalPrice": 4999,
-    "rating": 4.9,
-    "reviewsCount": 52,
-    "popularity": 96,
-    "dateAdded": "2024-02-10",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
-    "shortDescription": "Point-of-use shower and tap water conditioner without bag filter for immediate skin and hair protection.",
-    "description": "Zoftner Quick Fix Mini is Bounten's dedicated micro-application water conditioner designed for immediate personal wellness. Attached directly to your shower arm or bathroom tap without a bag filter, it neutralizes harsh hard water minerals to reduce hair fall, soothe dry skin, and prevent chalky stains on fixtures.",
-    "specifications": [
-      {
-        "label": "Category",
-        "value": "Zoftner Quick Fix (Without Bag Filter)"
-      },
-      {
-        "label": "Bag Filter Included",
-        "value": "No (Direct Faucet / Shower Fitting)"
-      },
-      {
-        "label": "Flow Capacity",
-        "value": "Up to 2,000 LPH"
-      },
-      {
-        "label": "Technology",
-        "value": "Advanced Electrolytic Conditioning (Resin-Free | Salt-Free | Chemical-Free)"
-      },
-      {
-        "label": "Water TDS Compatibility",
-        "value": "Works with input TDS up to 1,999 ppm"
-      },
-      {
-        "label": "Cabinet / Body Warranty",
-        "value": "1-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Electrode Warranty",
-        "value": "5-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Certifications",
-        "value": "ISO 9001, ISO 14001"
-      },
-      {
-        "label": "Housing Material",
-        "value": "Food Grade SS304 Polished Stainless Steel"
-      },
-      {
-        "label": "Connection Size",
-        "value": "0.5 inch (Universal Shower / Tap Fitting)"
-      },
-      {
-        "label": "Maintenance",
-        "value": "Zero Maintenance / No Cartridge Changes"
-      },
-      {
-        "label": "Design Lifespan",
-        "value": "12+ Years"
-      }
-    ],
-    "features": [
-      "Direct fitment on showers & taps without bag filter",
-      "Resin-Free | Salt-Free | Chemical-Free natural conditioning",
-      "Works with input water TDS up to 1,999 ppm",
-      "1-Year Unconditional Warranty on the housing body",
-      "5-Year Unconditional Warranty on the internal electrode",
-      "ISO 9001 & ISO 14001 certified manufacturing standard",
-      "Food grade SS304 polished body",
-      "Direct hair-fall and skin irritation protection from hard borewell water",
-      "Maintains essential healthy minerals without slimy feeling",
-      "Zero electricity required, fits in 2 minutes"
-    ],
-    "applications": [
-      "Bathing & Overhead Showers",
-      "Washbasin Taps & Faucets",
-      "Tiles & Bathroom Fixtures",
-      "Washing Machine Inlets"
-    ]
-  },
-  {
-    "id": "zoftner-pro-max-w1",
-    "aliases": [
-      "zoftnor-max-easyfit-w1"
-    ],
-    "name": "Zoftnor Max Easyfit W1",
-    "slug": "zoftner-pro-max-w1",
-    "category": "Zoftner Quick Fix",
-    "hasBagFilter": false,
-    "filterNote": "Without bag filter",
-    "price": 54087,
-    "originalPrice": 62000,
-    "rating": 4.9,
-    "reviewsCount": 64,
-    "popularity": 97,
-    "dateAdded": "2024-03-01",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
-    "shortDescription": "Compact whole-house 1,000 LPH electrolysis water softener without a bag filter, for apartments and compact residences.",
-    "description": "Zoftnor Max Easyfit W1 uses Bounten's signature electrolytic water treatment reactor for direct inline fitment without a bag filter. Designed for 1-2 BHK apartments and compact independent homes, it transforms scale-forming hardness into soft Aragonite crystals with zero salt refills, zero water wastage, and no chemical additives.",
-    "specifications": [
-      {
-        "label": "Category",
-        "value": "Zoftner Quick Fix (Without Bag Filter)"
-      },
-      {
-        "label": "Bag Filter Included",
-        "value": "No — Direct Inline Fitment"
-      },
-      {
-        "label": "Flow Capacity",
-        "value": "1,000 LPH (Litres Per Hour)"
-      },
-      {
-        "label": "Technology",
-        "value": "Advanced Electrolysis (Resin-Free | Salt-Free | Chemical-Free)"
-      },
-      {
-        "label": "Water TDS Compatibility",
-        "value": "Works up to 1,999 ppm (Backwash recommended above 2,000 ppm)"
-      },
-      {
-        "label": "Cabinet & Electrical Warranty",
-        "value": "1-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Electrode Warranty",
-        "value": "5-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Certifications",
-        "value": "ISO 9001, ISO 14001"
-      },
-      {
-        "label": "Reactor Material",
-        "value": "Food Grade SS304"
-      },
-      {
-        "label": "Recommended Property",
-        "value": "1-2 BHK Apartments / Individual Water Lines"
-      },
-      {
-        "label": "Pipe Connection Size",
-        "value": "1 inch"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "10-15 W (Energy efficient)"
-      },
-      {
-        "label": "Expected Lifespan",
-        "value": "15-18 Years"
-      }
-    ],
-    "features": [
-      "Compact direct inline fitment without a bag filter",
-      "Resin-Free, Salt-Free, Chemical-Free electrolysis technology",
-      "TDS input tolerance up to 1,999 ppm (backwash above 2,000 ppm)",
-      "1-Year Unconditional Warranty on cabinet body & electrical parts",
-      "5-Year Unconditional Warranty on the reactor electrode",
-      "Manufactured in compliance with ISO 9001 & ISO 14001",
-      "Food grade SS304 heavy-gauge construction",
-      "Zero backwash water waste — 100% water conservation",
-      "Maintains essential healthy calcium & magnesium minerals",
-      "Easy wall mount installation with direct rooftop tank integration"
-    ],
-    "applications": [
-      "1-2 BHK Flats & Apartments",
-      "Individual Water Inlets",
-      "Bathroom Geysers & Showers",
-      "Automatic Washing Machines"
-    ]
-  },
-  {
     "id": "zoftner-pro-w1",
     "aliases": [
       "zoftnor-pro-w1"
@@ -410,7 +128,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-01",
     "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Professional-grade 1,000 LPH electrolysis conditioning system with integrated Bag Filter for 1-2 BHK apartments and small villas.",
-    "description": "Zoftner Pro W1 is an advanced salt-free, resin-free, chemical-free whole-property water softener featuring an integrated high-efficiency bag filter. It combines pre-stage physical particulate removal with 18-level electrolysis technology, restructuring hard minerals into harmless Aragonite micro-crystals that will not adhere to pipes, geysers, or bathroom fixtures.",
+    "description": "Zoftnor Pro W1 is an advanced salt-free, resin-free, chemical-free whole-property water softener featuring an integrated high-efficiency bag filter. It combines pre-stage physical particulate removal with 18-level electrolysis technology, restructuring hard minerals into harmless Aragonite micro-crystals that will not adhere to pipes, geysers, or bathroom fixtures.",
     "specifications": [
       {
         "label": "Category",
@@ -506,7 +224,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-05",
     "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "High-capacity 2,000 LPH electrolysis conditioning system with Bag Filter for 2-3 BHK homes and independent duplexes.",
-    "description": "The Zoftner Pro W2 delivers 2,000 LPH continuous conditioned water with an extended 600mm Iridium MMO anode and a heavy-duty integrated bag filter. Engineered for high-flow multi-bathroom households, it stops scale build-up while removing rust, silt, and sediment without salt bags or water wastage.",
+    "description": "The Zoftnor Pro W2 delivers 2,000 LPH continuous conditioned water with an extended 600mm Iridium MMO anode and a heavy-duty integrated bag filter. Engineered for high-flow multi-bathroom households, it stops scale build-up while removing rust, silt, and sediment without salt bags or water wastage.",
     "specifications": [
       {
         "label": "Category",
@@ -585,12 +303,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-pro-max-w2",
+    "id": "zoftner-pro-w3",
     "aliases": [
+      "zoftner-pro-max-w2",
       "zoftnor-max-easyfit-w2"
     ],
-    "name": "Zoftnor Max Easyfit W2",
-    "slug": "zoftner-pro-max-w2",
+    "name": "Zoftnor Pro W3",
+    "slug": "zoftner-pro-w3",
     "category": "Zoftner Pro",
     "hasBagFilter": true,
     "filterNote": "Includes high-efficiency bag filter",
@@ -602,7 +321,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-05",
     "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Best-selling 2,000 LPH whole-property water softener with Bag Filter for 2-3 BHK homes and independent duplexes.",
-    "description": "Bounten's flagship Zoftner Pro Max W2 delivers 2,000 Litres Per Hour of scale-free water backed by an industrial-grade bag filter. It provides comprehensive scale prevention for multi-bathroom homes, geysers, washing machines, and luxury shower fittings without requiring salt bags or chemical regenerants.",
+    "description": "Bounten's flagship Zoftnor Pro W3 delivers 2,000 Litres Per Hour of scale-free water backed by an industrial-grade bag filter. It provides comprehensive scale prevention for multi-bathroom homes, geysers, washing machines, and luxury shower fittings without requiring salt bags or chemical regenerants.",
     "specifications": [
       {
         "label": "Category",
@@ -677,12 +396,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-pro-max-w3",
+    "id": "zoftner-pro-w4",
     "aliases": [
+      "zoftner-pro-max-w3",
       "zoftnor-max-easyfit-w3"
     ],
-    "name": "Zoftnor Max Easyfit W3",
-    "slug": "zoftner-pro-max-w3",
+    "name": "Zoftnor Pro W4",
+    "slug": "zoftner-pro-w4",
     "category": "Zoftner Pro",
     "hasBagFilter": true,
     "filterNote": "Includes high-efficiency bag filter",
@@ -694,7 +414,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-12",
     "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Robust 3,000 LPH water conditioning system with Bag Filter for large 3-4 BHK luxury villas and joint family homes.",
-    "description": "Zoftner Pro Max W3 delivers 3,000 LPH of conditioned water with an included bag filter to support large residences with multiple rain showers, high-flow diverters, and solar water heaters. It guarantees clean, scale-free water across all household pipelines with zero salt and zero chemicals.",
+    "description": "Zoftnor Pro W4 delivers 3,000 LPH of conditioned water with an included bag filter to support large residences with multiple rain showers, high-flow diverters, and solar water heaters. It guarantees clean, scale-free water across all household pipelines with zero salt and zero chemicals.",
     "specifications": [
       {
         "label": "Category",
@@ -769,12 +489,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-pro-max-w4",
+    "id": "zoftner-pro-w5",
     "aliases": [
+      "zoftner-pro-max-w4",
       "zoftnor-max-easyfit-w4"
     ],
-    "name": "Zoftnor Max Easyfit W4",
-    "slug": "zoftner-pro-max-w4",
+    "name": "Zoftnor Pro W5",
+    "slug": "zoftner-pro-w5",
     "category": "Zoftner Pro",
     "hasBagFilter": true,
     "filterNote": "Includes high-efficiency bag filter",
@@ -786,7 +507,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-18",
     "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Heavy-duty 4,000 LPH water softener with Bag Filter for grand villas, multi-family homes, and boutique commercial spaces.",
-    "description": "The Zoftner Pro Max W4 handles 4,000 Litres Per Hour with an industrial bag filtration assembly. It is engineered for large multi-story estates, commercial kitchens, clinics, and boutique hotels requiring uninterrupted high-volume scale protection without salt maintenance.",
+    "description": "The Zoftnor Pro W5 handles 4,000 Litres Per Hour with an industrial bag filtration assembly. It is engineered for large multi-story estates, commercial kitchens, clinics, and boutique hotels requiring uninterrupted high-volume scale protection without salt maintenance.",
     "specifications": [
       {
         "label": "Category",
@@ -861,12 +582,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-pro-max-w6",
+    "id": "zoftner-pro-w6",
     "aliases": [
+      "zoftner-pro-max-w6",
       "zoftnor-max-easyfit-w6"
     ],
-    "name": "Zoftnor Max Easyfit W6",
-    "slug": "zoftner-pro-max-w6",
+    "name": "Zoftnor Pro W6",
+    "slug": "zoftner-pro-w6",
     "category": "Zoftner Pro",
     "hasBagFilter": true,
     "filterNote": "Includes high-efficiency bag filter",
@@ -878,7 +600,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-25",
     "image": "/images/products/pro-slides/pro-6.jpg",
     "shortDescription": "Ultra-capacity 6,000 LPH commercial water softener with Bag Filter for apartment societies, hospitals, and resorts.",
-    "description": "The peak model of the Pro series, Zoftner Pro Max W6 delivers an ultra-high 6,000 Litres Per Hour flow capacity accompanied by high-volume bag filtration. It conditions water for entire residential towers, hospital facilities, commercial laundry plants, and luxury resorts with zero salt bags and zero backwash wastewater.",
+    "description": "The peak model of the Pro series, Zoftnor Pro W6 delivers an ultra-high 6,000 Litres Per Hour flow capacity accompanied by high-volume bag filtration. It conditions water for entire residential towers, hospital facilities, commercial laundry plants, and luxury resorts with zero salt bags and zero backwash wastewater.",
     "specifications": [
       {
         "label": "Category",
@@ -952,14 +674,15 @@ export const PRODUCTS_DATA = [
       "Gyms, Spas & Wellness Centres"
     ]
   },
-    {
-    "id": "zoftner-max-w1",
+  {
+    "id": "zoftner-quick-fix-q1",
     "aliases": [
+      "zoftner-max-w1",
       "zoftnor-max-w1",
       "zoftner-quick-fix-w1"
     ],
-    "name": "Zoftnor Max W1",
-    "slug": "zoftnor-max-w1",
+    "name": "Zoftnor Quick Fix - Q1",
+    "slug": "zoftner-quick-fix-q1",
     "category": "Zoftner Quick Fix",
     "hasBagFilter": false,
     "filterNote": "Without Bag Filter (Direct Inline Model)",
@@ -971,7 +694,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-02",
     "image": "/images/products/quick-fix/quick-fix-2.jpg",
     "shortDescription": "Streamlined 1,000 LPH inline electrolysis water softener without bag filter for direct plumbing in 1-2 BHK homes.",
-    "description": "Zoftnor Max W1 delivers 1,000 LPH of electrolytic hard water conditioning in a streamlined, compact inline design without a bag filter. Ideal for properties where pre-filtration is already installed or water has low suspended silt, it neutralizes limescale bonding directly on inlet pipes with zero salt and zero chemicals.",
+    "description": "Zoftnor Quick Fix - Q1 delivers 1,000 LPH of electrolytic hard water conditioning in a streamlined, compact inline design without a bag filter. Ideal for properties where pre-filtration is already installed or water has low suspended silt, it neutralizes limescale bonding directly on inlet pipes with zero salt and zero chemicals.",
     "specifications": [
       {
         "label": "Category",
@@ -1045,13 +768,14 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-max-w2",
+    "id": "zoftner-quick-fix-q2",
     "aliases": [
+      "zoftner-max-w2",
       "zoftnor-max-w2",
       "zoftner-quick-fix-w2"
     ],
-    "name": "Zoftnor Max W2",
-    "slug": "zoftnor-max-w2",
+    "name": "Zoftnor Quick Fix - Q2",
+    "slug": "zoftner-quick-fix-q2",
     "category": "Zoftner Quick Fix",
     "hasBagFilter": false,
     "filterNote": "Without Bag Filter (Direct Inline Model)",
@@ -1063,7 +787,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-08",
     "image": "/images/products/quick-fix/quick-fix-2.jpg",
     "shortDescription": "High-efficiency 2,000 LPH inline water softener without bag filter for 2-3 BHK homes and independent duplexes.",
-    "description": "The Zoftnor Max W2 offers 2,000 LPH capacity in a space-saving configuration without a bag filter. Designed for direct overhead tank outlet or inlet line connection, it protects bathrooms, kitchens, and water heaters from scale build-up while keeping natural minerals intact.",
+    "description": "The Zoftnor Quick Fix - Q2 offers 2,000 LPH capacity in a space-saving configuration without a bag filter. Designed for direct overhead tank outlet or inlet line connection, it protects bathrooms, kitchens, and water heaters from scale build-up while keeping natural minerals intact.",
     "specifications": [
       {
         "label": "Category",
@@ -1137,13 +861,14 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-max-w3",
+    "id": "zoftner-quick-fix-q3",
     "aliases": [
+      "zoftner-max-w3",
       "zoftnor-max-w3",
       "zoftner-quick-fix-w3"
     ],
-    "name": "Zoftnor Max W3",
-    "slug": "zoftnor-max-w3",
+    "name": "Zoftnor Quick Fix - Q3",
+    "slug": "zoftner-quick-fix-q3",
     "category": "Zoftner Quick Fix",
     "hasBagFilter": false,
     "filterNote": "Without Bag Filter (Direct Inline Model)",
@@ -1155,7 +880,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-15",
     "image": "/images/products/quick-fix/quick-fix-2.jpg",
     "shortDescription": "Robust 3,000 LPH inline water softener without bag filter for villas, joint family houses, and commercial kitchens.",
-    "description": "Zoftnor Max W3 delivers 3,000 LPH flow capacity without a bag filter assembly, making it the perfect scale prevention solution for large villas and commercial facilities with existing pre-treatment lines. Eliminates hard water scaling using high-efficiency electrolysis without chemical consumables.",
+    "description": "Zoftnor Quick Fix - Q3 delivers 3,000 LPH flow capacity without a bag filter assembly, making it the perfect scale prevention solution for large villas and commercial facilities with existing pre-treatment lines. Eliminates hard water scaling using high-efficiency electrolysis without chemical consumables.",
     "specifications": [
       {
         "label": "Category",
@@ -1228,12 +953,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-max-w4",
+    "id": "zoftner-quick-fix-q4",
     "aliases": [
+      "zoftner-max-w4",
       "zoftnor-max-w4"
     ],
-    "name": "Zoftnor Max W4",
-    "slug": "zoftnor-max-w4",
+    "name": "Zoftnor Quick Fix - Q4",
+    "slug": "zoftner-quick-fix-q4",
     "category": "Zoftner Quick Fix",
     "hasBagFilter": false,
     "filterNote": "Without Bag Filter (Direct Inline Model)",
@@ -1245,7 +971,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-20",
     "image": "/images/products/quick-fix/quick-fix-2.jpg",
     "shortDescription": "Heavy-duty 4,000 LPH inline water conditioner without bag filter for luxury villas and boutique commercial spaces.",
-    "description": "Zoftnor Max W4 provides powerful 4,000 LPH flow treatment in a direct inline configuration. Designed for large estates, multi-bathroom residences, and commercial kitchens with pre-existing sediment filters.",
+    "description": "Zoftnor Quick Fix - Q4 provides powerful 4,000 LPH flow treatment in a direct inline configuration. Designed for large estates, multi-bathroom residences, and commercial kitchens with pre-existing sediment filters.",
     "specifications": [
       {
         "label": "Category",
@@ -1313,12 +1039,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-max-w6",
+    "id": "zoftner-quick-fix-q5",
     "aliases": [
+      "zoftner-max-w6",
       "zoftnor-max-w6"
     ],
-    "name": "Zoftnor Max W6",
-    "slug": "zoftnor-max-w6",
+    "name": "Zoftnor Quick Fix - Q5",
+    "slug": "zoftner-quick-fix-q5",
     "category": "Zoftner Quick Fix",
     "hasBagFilter": false,
     "filterNote": "Without Bag Filter (Direct Inline Model)",
@@ -1330,7 +1057,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-24",
     "image": "/images/products/quick-fix/quick-fix-2.jpg",
     "shortDescription": "Ultra-capacity 6,000 LPH commercial inline water softener without bag filter for societies, clinics, and resorts.",
-    "description": "Zoftnor Max W6 delivers 6,000 Litres Per Hour scale conditioning for apartment blocks, hospitals, and resorts, connecting directly into main water lines.",
+    "description": "Zoftnor Quick Fix - Q5 delivers 6,000 Litres Per Hour scale conditioning for apartment blocks, hospitals, and resorts, connecting directly into main water lines.",
     "specifications": [
       {
         "label": "Category",
@@ -1397,12 +1124,13 @@ export const PRODUCTS_DATA = [
     ]
   },
   {
-    "id": "zoftner-max-w8",
+    "id": "zoftner-quick-fix-q6",
     "aliases": [
+      "zoftner-max-w8",
       "zoftnor-max-w8"
     ],
-    "name": "Zoftnor Max W8",
-    "slug": "zoftnor-max-w8",
+    "name": "Zoftnor Quick Fix - Q6",
+    "slug": "zoftner-quick-fix-q6",
     "category": "Zoftner Quick Fix",
     "hasBagFilter": false,
     "filterNote": "Industrial High-Flow Electrolysis Column",
@@ -1414,7 +1142,7 @@ export const PRODUCTS_DATA = [
     "dateAdded": "2024-03-28",
     "image": "/images/products/quick-fix/quick-fix-2.jpg",
     "shortDescription": "High-volume 8,000 LPH industrial electrolytic water softening column for commercial complexes and apartment blocks.",
-    "description": "Zoftnor Max W8 is a high-volume 8,000 LPH industrial stainless steel electrolytic reactor column designed for heavy commercial facilities, gated complexes, and production lines.",
+    "description": "Zoftnor Quick Fix - Q6 is a high-volume 8,000 LPH industrial stainless steel electrolytic reactor column designed for heavy commercial facilities, gated complexes, and production lines.",
     "specifications": [
       {
         "label": "Category",
@@ -1478,258 +1206,6 @@ export const PRODUCTS_DATA = [
       "Gated Communities & Townships",
       "Manufacturing Facilities",
       "Large Luxury Resorts"
-    ]
-  },
-  {
-    "id": "zoftner-max-w10",
-    "aliases": [
-      "zoftnor-max-w10"
-    ],
-    "name": "Zoftnor Max W10",
-    "slug": "zoftnor-max-w10",
-    "category": "Zoftner Quick Fix",
-    "hasBagFilter": false,
-    "filterNote": "Industrial High-Flow Electrolysis Column",
-    "price": 237615,
-    "originalPrice": 268000,
-    "rating": 5.0,
-    "reviewsCount": 18,
-    "popularity": 85,
-    "dateAdded": "2024-04-01",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
-    "shortDescription": "Heavy industrial 10,000 LPH stainless electrolysis water softening column for major residential towers and institutions.",
-    "description": "Zoftnor Max W10 provides 10,000 LPH uninterrupted scale protection for multi-story residential towers, institutional campuses, and processing plants.",
-    "specifications": [
-      {
-        "label": "Category",
-        "value": "Zoftner Industrial Column"
-      },
-      {
-        "label": "Bag Filter Included",
-        "value": "No (Industrial Flanged Connection)"
-      },
-      {
-        "label": "Flow Capacity",
-        "value": "10,000 LPH (Litres Per Hour)"
-      },
-      {
-        "label": "Technology",
-        "value": "High-Capacity Electrolysis (Resin-Free | Salt-Free)"
-      },
-      {
-        "label": "Water TDS Compatibility",
-        "value": "Works up to 1,999 ppm"
-      },
-      {
-        "label": "Cabinet & Electrical Warranty",
-        "value": "1-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Electrode Warranty",
-        "value": "5-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Certifications",
-        "value": "ISO 9001, ISO 14001"
-      },
-      {
-        "label": "Reactor Material",
-        "value": "Industrial SS304/SS316 Column"
-      },
-      {
-        "label": "Recommended Property",
-        "value": "High-Rise Residential Towers & Campuses"
-      },
-      {
-        "label": "Pipe Connection Size",
-        "value": "3 inch Flanged"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "65 W"
-      },
-      {
-        "label": "Expected Lifespan",
-        "value": "18-20 Years"
-      }
-    ],
-    "features": [
-      "10,000 LPH industrial scale prevention",
-      "Flanged heavy stainless reactor column",
-      "Zero maintenance, 100% water recovery"
-    ],
-    "applications": [
-      "Residential High-Rise Complexes",
-      "University Campuses & Hospitals",
-      "Commercial Processing Units"
-    ]
-  },
-  {
-    "id": "zoftner-max-w12",
-    "aliases": [
-      "zoftnor-max-w12"
-    ],
-    "name": "Zoftnor Max W12",
-    "slug": "zoftnor-max-w12",
-    "category": "Zoftner Quick Fix",
-    "hasBagFilter": false,
-    "filterNote": "Industrial High-Flow Electrolysis Column",
-    "price": 243815,
-    "originalPrice": 275000,
-    "rating": 5.0,
-    "reviewsCount": 15,
-    "popularity": 84,
-    "dateAdded": "2024-04-05",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
-    "shortDescription": "Heavy-duty 12,000 LPH commercial water conditioner for massive gated communities, hotels, and industrial laundries.",
-    "description": "Zoftnor Max W12 handles massive 12,000 LPH flow rates with ease. Designed for major hotel chains, large residential townships, and industrial boiler feed lines.",
-    "specifications": [
-      {
-        "label": "Category",
-        "value": "Zoftner Industrial Column"
-      },
-      {
-        "label": "Bag Filter Included",
-        "value": "No (Industrial Flanged Connection)"
-      },
-      {
-        "label": "Flow Capacity",
-        "value": "12,000 LPH (Litres Per Hour)"
-      },
-      {
-        "label": "Technology",
-        "value": "High-Capacity Electrolysis (Resin-Free | Salt-Free)"
-      },
-      {
-        "label": "Water TDS Compatibility",
-        "value": "Works up to 1,999 ppm"
-      },
-      {
-        "label": "Cabinet & Electrical Warranty",
-        "value": "1-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Electrode Warranty",
-        "value": "5-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Certifications",
-        "value": "ISO 9001, ISO 14001"
-      },
-      {
-        "label": "Reactor Material",
-        "value": "Industrial SS304/SS316 Column"
-      },
-      {
-        "label": "Recommended Property",
-        "value": "Massive Gated Townships & Hotels"
-      },
-      {
-        "label": "Pipe Connection Size",
-        "value": "3 inch Flanged"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "80 W"
-      },
-      {
-        "label": "Expected Lifespan",
-        "value": "18-20 Years"
-      }
-    ],
-    "features": [
-      "12,000 LPH continuous industrial flow rate",
-      "Stainless steel reactor with multi-stage MMO electrode grid",
-      "Zero chemicals, zero salt, zero discharge"
-    ],
-    "applications": [
-      "Townships & Villa Communities",
-      "5-Star Hotels & Resorts",
-      "Industrial Boiler Lines"
-    ]
-  },
-  {
-    "id": "zoftner-max-w14",
-    "aliases": [
-      "zoftnor-max-w14"
-    ],
-    "name": "Zoftnor Max W14",
-    "slug": "zoftnor-max-w14",
-    "category": "Zoftner Quick Fix",
-    "hasBagFilter": false,
-    "filterNote": "Industrial Flagship Electrolysis Column",
-    "price": 259315,
-    "originalPrice": 292000,
-    "rating": 5.0,
-    "reviewsCount": 12,
-    "popularity": 83,
-    "dateAdded": "2024-04-10",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
-    "shortDescription": "Flagship 14,000 LPH industrial high-flow electrolysis water softening reactor for manufacturing and large townships.",
-    "description": "Zoftnor Max W14 is Bounten's flagship ultra-high-flow commercial water conditioning reactor delivering 14,000 LPH of scale-free water for major infrastructure and manufacturing facilities.",
-    "specifications": [
-      {
-        "label": "Category",
-        "value": "Zoftner Industrial Column"
-      },
-      {
-        "label": "Bag Filter Included",
-        "value": "No (Industrial Flanged Connection)"
-      },
-      {
-        "label": "Flow Capacity",
-        "value": "14,000 LPH (Litres Per Hour)"
-      },
-      {
-        "label": "Technology",
-        "value": "High-Capacity Electrolysis (Resin-Free | Salt-Free)"
-      },
-      {
-        "label": "Water TDS Compatibility",
-        "value": "Works up to 1,999 ppm"
-      },
-      {
-        "label": "Cabinet & Electrical Warranty",
-        "value": "1-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Electrode Warranty",
-        "value": "5-Year Unconditional Warranty*"
-      },
-      {
-        "label": "Certifications",
-        "value": "ISO 9001, ISO 14001"
-      },
-      {
-        "label": "Reactor Material",
-        "value": "Industrial SS304/SS316 Column"
-      },
-      {
-        "label": "Recommended Property",
-        "value": "Major Townships & Industrial Infrastructure"
-      },
-      {
-        "label": "Pipe Connection Size",
-        "value": "4 inch Flanged"
-      },
-      {
-        "label": "Power Consumption",
-        "value": "100 W"
-      },
-      {
-        "label": "Expected Lifespan",
-        "value": "18-20 Years"
-      }
-    ],
-    "features": [
-      "14,000 LPH flagship maximum capacity",
-      "Heavy-duty industrial flanged column construction",
-      "1-Year Unit and 5-Year Electrode Unconditional Warranty"
-    ],
-    "applications": [
-      "Large Gated Townships",
-      "Industrial Manufacturing Facilities",
-      "Central Infrastructure Plants"
     ]
   }
 ];

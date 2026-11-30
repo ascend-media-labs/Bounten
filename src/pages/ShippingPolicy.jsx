@@ -32,7 +32,7 @@ export default function ShippingPolicy() {
             <section className="space-y-2">
               <h2 className="text-base sm:text-lg font-bold text-[#081C3B]">1. PAN India Service Coverage</h2>
               <p>
-                <strong>BOUNTEN</strong> ships its complete range of water treatment products, including Zoftnor Max Easyfit models, Zoftnor Pro units, inline Descalers, and Turbfree sediment pre-filters, across all states and union territories in India.
+                <strong>BOUNTEN</strong> ships its complete range of water treatment products, including Zoftnor Pro and Zoftnor Quick Fix units, and Turbfree sediment pre-filters, across all states and union territories in India.
               </p>
             </section>
 

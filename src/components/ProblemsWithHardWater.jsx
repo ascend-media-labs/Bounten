@@ -45,7 +45,7 @@ export default function ProblemsWithHardWater() {
       id="problems"
       className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 relative"
     >
-      <div className="relative rounded-3xl bg-gradient-to-b from-white via-sky-50/20 to-white p-4 sm:p-6 md:p-8 lg:px-12 border border-slate-200/80 shadow-xs overflow-hidden">
+      <div className="relative max-w-[76rem] mx-auto rounded-3xl bg-gradient-to-b from-white via-sky-50/20 to-white p-4 sm:p-6 md:p-8 lg:px-12 border border-slate-200/80 shadow-xs overflow-hidden">
         
         {/* Section Header */}
         <AnimatedSection animation="fade-up" duration={700}>
@@ -61,8 +61,8 @@ export default function ProblemsWithHardWater() {
           </div>
         </AnimatedSection>
 
-        {/* 4 Problems Cards Grid */}
-        <div className="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-10">
+        {/* 4 Problems Cards Grid: two per row, name written on the photo */}
+        <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
           {HARD_WATER_PROBLEMS.map((problem, idx) => (
             <AnimatedSection
               key={problem.id}
@@ -73,7 +73,7 @@ export default function ProblemsWithHardWater() {
             >
               <div
                 onClick={() => setSelectedProblem(problem)}
-                className={`group relative w-full h-full max-sm:h-auto max-sm:aspect-[4/3] flex flex-col rounded-2xl max-sm:rounded-3xl overflow-hidden bg-white border border-slate-200/90 shadow-sm hover:shadow-2xl hover-lift transition-all duration-300 cursor-pointer ${problem.themeClass.glow}`}
+                className={`group relative w-full aspect-[4/3] lg:aspect-[1732/908] rounded-3xl overflow-hidden bg-slate-100 shadow-sm hover:shadow-2xl hover-lift transition-all duration-300 cursor-pointer ${problem.themeClass.glow}`}
                 role="button"
                 tabIndex={0}
                 onKeyDown={(e) => {
@@ -84,30 +84,26 @@ export default function ProblemsWithHardWater() {
                 }}
                 aria-label={`View details about ${problem.title}`}
               >
-                {/* Mobile: text on top of the photo. Tablet and desktop: caption bar below it */}
-                <div className="relative w-full aspect-[1732/908] lg:aspect-[12/5] max-sm:absolute max-sm:inset-0 max-sm:h-full max-sm:aspect-auto overflow-hidden bg-slate-100">
-                  <img
-                    src={problem.cardImage}
-                    alt={problem.title}
-                    className="w-full h-full block object-cover object-[center_30%] transform group-hover:scale-105 transition-transform duration-700 ease-out"
-                    loading="lazy"
-                  />
-                  {/* Mobile shading so the white text stays readable */}
-                  <div className="sm:hidden absolute inset-0 bg-gradient-to-br from-slate-950/80 via-slate-950/35 to-slate-950/10 pointer-events-none" />
-                </div>
+                {/* Problem Photo fills the card */}
+                <img
+                  src={problem.cardImage}
+                  alt={problem.title}
+                  className="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                  loading="lazy"
+                />
+                {/* Shading so the white text stays readable */}
+                <div className="absolute inset-0 bg-gradient-to-br from-slate-950/75 via-slate-950/25 to-transparent pointer-events-none" />
 
-                {/* Name and summary on the left, arrow on the right (on mobile the arrow drops to the bottom) */}
-                <div className="flex-1 flex items-center gap-3 px-4 py-3 lg:px-5 text-left max-sm:relative max-sm:flex-col max-sm:items-start max-sm:p-4">
-                  <div className="flex-1 min-w-0 space-y-1">
-                    <h3 className="text-base lg:text-xl font-medium text-[#081C3B] max-sm:text-xl max-sm:text-white max-sm:max-w-[80%] max-sm:drop-shadow-md leading-snug [font-family:'Playfair_Display',Georgia,serif]">
-                      {problem.title}
-                    </h3>
-                    <p className="card-summary text-xs sm:text-[13px] lg:text-sm text-slate-500 max-sm:text-white max-sm:font-medium max-sm:max-w-[75%] max-sm:drop-shadow leading-snug">
-                      {problem.cardSummary}
-                    </p>
-                  </div>
-                  <span className="shrink-0 w-9 h-9 max-sm:w-10 max-sm:h-10 rounded-full border border-slate-300 text-[#081C3B] max-sm:border-white max-sm:text-white max-sm:bg-slate-950/30 flex items-center justify-center group-hover:bg-[#081C3B] group-hover:border-[#081C3B] group-hover:text-white transition-colors duration-300">
-                    <ArrowRight className="w-4 h-4" />
+                {/* Name and summary top left, arrow bottom left */}
+                <div className="absolute inset-0 flex flex-col items-start text-left p-4 sm:p-5 lg:p-6">
+                  <h3 className="max-w-[80%] lg:max-w-[60%] text-xl sm:text-2xl lg:text-[1.65rem] font-medium leading-tight text-white drop-shadow-md [font-family:'Playfair_Display',Georgia,serif]">
+                    {problem.title}
+                  </h3>
+                  <p className="card-summary mt-1.5 max-w-[75%] lg:max-w-[55%] text-xs sm:text-sm font-medium leading-snug text-white drop-shadow">
+                    {problem.cardSummary}
+                  </p>
+                  <span className="mt-auto shrink-0 w-10 h-10 lg:w-11 lg:h-11 rounded-full border border-white text-white bg-slate-950/30 flex items-center justify-center group-hover:bg-white group-hover:text-[#081C3B] transition-colors duration-300">
+                    <ArrowRight className="w-4 h-4 lg:w-5 lg:h-5" />
                   </span>
                 </div>
               </div>

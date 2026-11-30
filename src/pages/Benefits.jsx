@@ -176,7 +176,7 @@ export default function Benefits() {
                 <span>ADVANCED ELECTROLYSIS TECHNOLOGY</span>
               </div>
               <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-normal">
-                The Bounten Pro Water Softener, like Tyent Water Ionizer, operates using the principle of electrolysis. Unlike conventional water softeners, it does not require resin, salt, or chemicals, making it a <strong>100% resin-free, salt-free, and chemical-free</strong> water softening solution.
+                The Bounten Pro Water Softener operates using the principle of electrolysis. Unlike conventional water softeners, it does not require resin, salt, or chemicals, making it a <strong>100% resin-free, salt-free, and chemical-free</strong> water softening solution.
               </p>
             </div>
 

@@ -19,7 +19,6 @@ const ATTRIBUTE_FILTERS = [
   { id: 'all', label: 'All Attributes' },
   { id: 'with-bag', label: 'With Bag Filter (Zoftner Pro)' },
   { id: 'without-bag', label: 'Without Bag Filter (Zoftner Quick Fix)' },
-  { id: 'under-10k', label: 'Under ₹10,000 (Descalers & Minis)' },
   { id: 'above-50k', label: '₹50,000 & Above (Whole-Property Systems)' }
 ];
 
@@ -91,8 +90,6 @@ export default function Products() {
       result = result.filter((p) => p.hasBagFilter === true);
     } else if (selectedAttribute === 'without-bag') {
       result = result.filter((p) => p.hasBagFilter === false);
-    } else if (selectedAttribute === 'under-10k') {
-      result = result.filter((p) => p.price < 10000);
     } else if (selectedAttribute === 'above-50k') {
       result = result.filter((p) => p.price >= 50000);
     }
@@ -222,7 +219,7 @@ export default function Products() {
                   All models come without a bag filter.
                 </p>
                 <p className="text-xs text-slate-500 mt-1.5 leading-relaxed font-normal">
-                  Compact inline electrolytic descalers for direct plumbing with pre-filtration.
+                  Compact inline electrolytic softeners for direct plumbing with pre-filtration.
                 </p>
               </button>
 

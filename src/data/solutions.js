@@ -26,16 +26,25 @@ export const SOLUTIONS_DATA = [
       "Tiles & Bathroom Fixtures (helps minimise hard-water stains)"
     ],
     recommendedModels: [
-      "Zoftner Pro W1 (With Bag Filter)",
-      "Zoftner Pro W2 (With Bag Filter)",
-      "Zoftner Quick Fix W1 (Without Bag Filter)",
-      "Zoftner Quick Fix W2 (Without Bag Filter)",
-      "Zoftner Quick Fix Descaler"
+      "Zoftnor Pro W1 (With Bag Filter)",
+      "Zoftnor Pro W2 (With Bag Filter)",
+      "Zoftnor Quick Fix - Q1 (Without Bag Filter)",
+      "Zoftnor Quick Fix - Q2 (Without Bag Filter)"
     ]
   },
   {
     id: "commercial",
     title: "Commercial Applications",
+    highlight: {
+      heading: "Suitable for Drinking",
+      tagline: "Soft Water. Without Added Salt. Suitable for Drinking.",
+      paragraphs: [
+        "Conventional salt- and resin-based water softeners replace hardness minerals with sodium, making the treated water potentially unsuitable for drinking.",
+        "BOUNTEN uses advanced salt-free, resin-free technology to address hard water problems without adding sodium to your water.",
+        "Enjoy treated water for bathing, cooking, washing and drinking, provided it meets drinking water quality standards."
+      ],
+      points: ["No Salt.", "No Resin.", "No Added Sodium."]
+    },
     subtitle: "High-Efficiency Scale Prevention for Hotels, Resorts, Hospitals, Gyms & Offices",
     image: "/images/solutions/commercial.jpg",
     description: "Ideal for commercial spaces including hotels, resorts, restaurants, hospitals, clinics, gyms, wellness centres, and corporate office complexes. Bounten delivers heavy-duty electrolysis systems that condition thousands of litres per hour with zero wastewater and zero salt refill costs.",
@@ -56,10 +65,10 @@ export const SOLUTIONS_DATA = [
       "Guest houses and serviced apartments"
     ],
     recommendedModels: [
-      "Zoftner Pro Max W4 (With Bag Filter)",
-      "Zoftner Pro Max W6 (With Bag Filter)",
-      "Zoftner Pro W2 (With Bag Filter)",
-      "Zoftner Quick Fix W3 (Without Bag Filter)"
+      "Zoftnor Pro W5 (With Bag Filter)",
+      "Zoftnor Pro W6 (With Bag Filter)",
+      "Zoftnor Pro W2 (With Bag Filter)",
+      "Zoftnor Quick Fix - Q3 (Without Bag Filter)"
     ]
   },
   {
@@ -82,8 +91,8 @@ export const SOLUTIONS_DATA = [
       "Textile, Dyeing & Chemical Processing Units"
     ],
     recommendedModels: [
-      "Zoftner Pro Max W6 (With Bag Filter)",
-      "Zoftner Pro W2 (With Bag Filter)",
+      "Zoftnor Pro W6 (With Bag Filter)",
+      "Zoftnor Pro W2 (With Bag Filter)",
       "Custom High-Flow Electrolysis Skids"
     ]
   },
@@ -107,8 +116,8 @@ export const SOLUTIONS_DATA = [
       "Dairy & Livestock Farming Operations"
     ],
     recommendedModels: [
-      "Zoftner Pro Max W4 (With Bag Filter)",
-      "Zoftner Pro Max W6 (With Bag Filter)"
+      "Zoftnor Pro W5 (With Bag Filter)",
+      "Zoftnor Pro W6 (With Bag Filter)"
     ]
   },
   {
@@ -131,9 +140,9 @@ export const SOLUTIONS_DATA = [
       "Decorative Fountains & Aquatic Water Features"
     ],
     recommendedModels: [
-      "Zoftner Pro Max W3 (With Bag Filter)",
-      "Zoftner Pro Max W6 (With Bag Filter)",
-      "Zoftner Quick Fix W3 (Without Bag Filter)"
+      "Zoftnor Pro W4 (With Bag Filter)",
+      "Zoftnor Pro W6 (With Bag Filter)",
+      "Zoftnor Quick Fix - Q3 (Without Bag Filter)"
     ]
   },
   {
@@ -156,9 +165,9 @@ export const SOLUTIONS_DATA = [
       "Spas, Salons & Wellness Centers"
     ],
     recommendedModels: [
-      "Zoftner Pro Max W4 (With Bag Filter)",
-      "Zoftner Pro Max W6 (With Bag Filter)",
-      "Zoftner Pro W2 (With Bag Filter)"
+      "Zoftnor Pro W5 (With Bag Filter)",
+      "Zoftnor Pro W6 (With Bag Filter)",
+      "Zoftnor Pro W2 (With Bag Filter)"
     ]
   }
 ];

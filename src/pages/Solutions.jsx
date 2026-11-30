@@ -192,6 +192,40 @@ export default function Solutions() {
                   </div>
 
                 </div>
+
+                {/* Optional extra content block for this category */}
+                {solution.highlight && (
+                  <div className="mt-5 lg:mt-6 rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 via-white to-emerald-50/60 p-4 sm:p-6 text-center space-y-3">
+                    <div className="space-y-1">
+                      <h3 className="text-xl sm:text-2xl font-black text-[#081C3B] tracking-tight">
+                        {solution.highlight.heading}
+                      </h3>
+                      <span className="block text-sm sm:text-base font-bold text-[#0070cc]">
+                        {solution.highlight.tagline}
+                      </span>
+                    </div>
+
+                    <div className="max-w-3xl mx-auto space-y-2">
+                      {solution.highlight.paragraphs.map((text) => (
+                        <p key={text} className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                          {text}
+                        </p>
+                      ))}
+                    </div>
+
+                    <ul className="flex flex-wrap items-center justify-center gap-2 pt-1">
+                      {solution.highlight.points.map((point) => (
+                        <li
+                          key={point}
+                          className="inline-flex items-center gap-1.5 bg-white border border-emerald-200 text-[#081C3B] text-xs sm:text-sm font-black px-3.5 py-1.5 rounded-full shadow-xs"
+                        >
+                          <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </section>
             </AnimatedSection>
           );
