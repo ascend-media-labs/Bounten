@@ -7,14 +7,12 @@ export const COMPANY_CONFIG = {
   tagline: "Advanced Water Softening & Treatment Solutions",
   
   // WhatsApp destination number (without + or spaces for wa.me API)
-  whatsappNumber: "919542666644",
-  secondaryWhatsAppNumber: "919666877577",
-  displayWhatsApp: "+91 9542666644 / +91 9666877577",
+  whatsappNumber: "919666877577",
+  displayWhatsApp: "+91 9666877577",
 
   // Phone numbers
-  phone: "+91 9542666644",
-  secondaryPhone: "+91 9666877577",
-  displayPhone: "+91 9542666644 / +91 9666877577",
+  phone: "+91 9666877577",
+  displayPhone: "+91 9666877577",
   marketingPhone: "+91 9666877577",
 
   // Emails
@@ -65,7 +63,6 @@ export const COMPANY_CONFIG = {
 
   // Downloads
   brochureUrl: "/bounten-brochure.pdf",
-  flyerUrl: "/bounten-flyer.pdf",
 
   // Key stats
   stats: [

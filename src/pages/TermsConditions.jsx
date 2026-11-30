@@ -32,7 +32,7 @@ export default function TermsConditions() {
             <section className="space-y-2">
               <h2 className="text-base sm:text-lg font-bold text-[#081C3B]">1. Introduction & Acceptance</h2>
               <p>
-                By accessing <strong>bounten.com</strong>, downloading product brochures or flyers, or placing inquiries via our integrated WhatsApp channel, you agree to be bound by these Terms and Conditions established by <strong>KCS Pride Products LLP</strong> ("BOUNTEN", "we", "our").
+                By accessing <strong>bounten.com</strong>, downloading product brochures, or placing inquiries via our integrated WhatsApp channel, you agree to be bound by these Terms and Conditions established by <strong>KCS Pride Products LLP</strong> ("BOUNTEN", "we", "our").
               </p>
             </section>
 

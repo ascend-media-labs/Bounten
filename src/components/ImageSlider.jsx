@@ -1,16 +1,15 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-const AUTOPLAY_MS = 3000;
 const SWIPE_THRESHOLD_PX = 40;
 const DRAG_START_PX = 6;
 
 /**
- * Square photo slider: auto-advances every 3 seconds, supports touch swipe and
- * mouse drag, and links every slide to the given page.
+ * Square photo slider: the visitor moves it with the left/right arrows, the dots,
+ * touch swipe or mouse drag. Every slide links to the given page.
  */
-export default function ImageSlider({ images, alt, to }) {
+export default function ImageSlider({ images, alt, to, fit = 'cover' }) {
   const [index, setIndex] = useState(0);
   const [dragX, setDragX] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
@@ -19,13 +18,6 @@ export default function ImageSlider({ images, alt, to }) {
   const total = images.length;
 
   const goTo = (next) => setIndex((next + total) % total);
-
-  // Restarts after every slide change, so a manual swipe gets a full 3 seconds
-  useEffect(() => {
-    if (isDragging || total < 2) return undefined;
-    const timer = setTimeout(() => setIndex((i) => (i + 1) % total), AUTOPLAY_MS);
-    return () => clearTimeout(timer);
-  }, [index, isDragging, total]);
 
   const handlePointerDown = (e) => {
     if (e.button !== 0) return;
@@ -58,7 +50,7 @@ export default function ImageSlider({ images, alt, to }) {
   };
 
   return (
-    <div className="relative w-full aspect-square overflow-hidden select-none group/slider">
+    <div className="relative w-full aspect-square overflow-hidden select-none">
       <div
         className={`flex h-full touch-pan-y ${isDragging ? 'cursor-grabbing' : 'transition-transform duration-500 ease-out'}`}
         style={{ transform: `translateX(calc(${-index * 100}% + ${dragX}px))` }}
@@ -86,14 +78,14 @@ export default function ImageSlider({ images, alt, to }) {
               src={src}
               alt={`${alt} - photo ${i + 1} of ${total}`}
               draggable={false}
-              className="w-full h-full object-cover"
+              className={`w-full h-full ${fit === 'contain' ? 'object-contain bg-[#dddcda]' : 'object-cover'}`}
               loading="lazy"
             />
           </Link>
         ))}
       </div>
 
-      {/* Previous / Next arrows (shown on hover) */}
+      {/* Previous / Next arrows */}
       {[
         { step: -1, Icon: ChevronLeft, side: 'left-2', label: 'Previous photo' },
         { step: 1, Icon: ChevronRight, side: 'right-2', label: 'Next photo' }
@@ -103,9 +95,9 @@ export default function ImageSlider({ images, alt, to }) {
           type="button"
           onClick={() => goTo(index + step)}
           aria-label={label}
-          className={`absolute top-1/2 -translate-y-1/2 ${side} w-8 h-8 rounded-full bg-white/90 text-[#081C3B] shadow-md flex items-center justify-center opacity-0 group-hover/slider:opacity-100 focus-visible:opacity-100 transition-opacity`}
+          className={`absolute top-1/2 -translate-y-1/2 ${side} btn-press w-9 h-9 rounded-full bg-white/95 text-[#081C3B] border border-slate-200 shadow-lg flex items-center justify-center hover:bg-[#081C3B] hover:text-white transition-colors cursor-pointer`}
         >
-          <Icon className="w-4 h-4" />
+          <Icon className="w-5 h-5" strokeWidth={2.6} />
         </button>
       ))}
 

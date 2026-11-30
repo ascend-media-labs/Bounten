@@ -45,12 +45,12 @@ export default function ProblemsWithHardWater() {
       id="problems"
       className="scroll-mt-14 sm:scroll-mt-16 md:scroll-mt-20 w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 2xl:px-12 relative"
     >
-      <div className="relative rounded-3xl bg-gradient-to-b from-white via-sky-50/20 to-white p-4 sm:p-5 md:p-6 lg:p-7 border border-slate-200/80 shadow-xs overflow-hidden">
+      <div className="relative rounded-3xl bg-gradient-to-b from-white via-sky-50/20 to-white p-4 sm:p-5 md:p-6 border border-slate-200/80 shadow-xs overflow-hidden">
         
         {/* Section Header */}
         <AnimatedSection animation="fade-up" duration={700}>
           <div className="relative z-10 max-w-2xl mx-auto text-center mb-3.5 sm:mb-4.5">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-[#081C3B] tracking-tight leading-[1.12]">
+            <h2 className="text-xl min-[400px]:text-2xl sm:text-3xl md:text-4xl font-black text-[#081C3B] tracking-tight leading-[1.12]">
               Problems with{' '}
               <span className="text-[#0284c7]">Hard Water</span>
             </h2>
@@ -62,7 +62,7 @@ export default function ProblemsWithHardWater() {
         </AnimatedSection>
 
         {/* 4 Problems Cards Grid */}
-        <div className="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
+        <div className="relative z-10 w-full grid grid-cols-1 sm:grid-cols-2 gap-4">
           {HARD_WATER_PROBLEMS.map((problem, idx) => (
             <AnimatedSection
               key={problem.id}
@@ -73,7 +73,7 @@ export default function ProblemsWithHardWater() {
             >
               <div
                 onClick={() => setSelectedProblem(problem)}
-                className={`group relative bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl hover-lift transition-all duration-300 cursor-pointer overflow-hidden flex flex-col h-full ${problem.themeClass.glow}`}
+                className={`group relative w-full h-full max-sm:h-auto max-sm:aspect-[4/3] flex flex-col rounded-2xl max-sm:rounded-3xl overflow-hidden bg-white border border-slate-200/90 shadow-sm hover:shadow-2xl hover-lift transition-all duration-300 cursor-pointer ${problem.themeClass.glow}`}
                 role="button"
                 tabIndex={0}
                 onKeyDown={(e) => {
@@ -84,30 +84,31 @@ export default function ProblemsWithHardWater() {
                 }}
                 aria-label={`View details about ${problem.title}`}
               >
-                {/* Problem Photo */}
-                <div className="relative w-full aspect-[4/3] overflow-hidden bg-white">
+                {/* Mobile: text on top of the photo. Tablet and desktop: caption bar below it */}
+                <div className="relative w-full aspect-[1732/908] lg:aspect-[12/5] max-sm:absolute max-sm:inset-0 max-sm:h-full max-sm:aspect-auto overflow-hidden bg-slate-100">
                   <img
                     src={problem.cardImage}
                     alt={problem.title}
-                    style={{ objectPosition: problem.imagePosition }}
-                    className="w-full h-full block object-cover transform group-hover:scale-[1.02] transition-transform duration-300 ease-out"
+                    className="w-full h-full block object-cover object-[center_30%] transform group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
                   />
-                  
-                  {/* Subtle Gradient Hover Action Hint */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4 p-3">
-                    <span className="bg-white/95 backdrop-blur-xs text-[#081C3B] text-xs font-bold px-3.5 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 transform translate-y-2 group-hover:translate-y-0 transition-transform">
-                      <span>Click to view solutions</span>
-                      <ArrowRight className="w-3.5 h-3.5 text-sky-600" />
-                    </span>
-                  </div>
+                  {/* Mobile shading so the white text stays readable */}
+                  <div className="sm:hidden absolute inset-0 bg-gradient-to-br from-slate-950/80 via-slate-950/35 to-slate-950/10 pointer-events-none" />
                 </div>
 
-                {/* Problem Name */}
-                <div className="flex-1 flex items-center justify-center px-3 py-3 sm:py-4 border-t border-slate-100">
-                  <h3 className="text-sm sm:text-base xl:text-lg font-black text-[#081C3B] text-center leading-snug">
-                    {problem.title}
-                  </h3>
+                {/* Name and summary on the left, arrow on the right (on mobile the arrow drops to the bottom) */}
+                <div className="flex-1 flex items-center gap-3 px-4 py-3 lg:px-5 text-left max-sm:relative max-sm:flex-col max-sm:items-start max-sm:p-4">
+                  <div className="flex-1 min-w-0 space-y-1">
+                    <h3 className="text-base lg:text-xl font-medium text-[#081C3B] max-sm:text-xl max-sm:text-white max-sm:max-w-[80%] max-sm:drop-shadow-md leading-snug [font-family:'Playfair_Display',Georgia,serif]">
+                      {problem.title}
+                    </h3>
+                    <p className="card-summary text-xs sm:text-[13px] lg:text-sm text-slate-500 max-sm:text-white max-sm:font-medium max-sm:max-w-[75%] max-sm:drop-shadow leading-snug">
+                      {problem.cardSummary}
+                    </p>
+                  </div>
+                  <span className="shrink-0 w-9 h-9 max-sm:w-10 max-sm:h-10 rounded-full border border-slate-300 text-[#081C3B] max-sm:border-white max-sm:text-white max-sm:bg-slate-950/30 flex items-center justify-center group-hover:bg-[#081C3B] group-hover:border-[#081C3B] group-hover:text-white transition-colors duration-300">
+                    <ArrowRight className="w-4 h-4" />
+                  </span>
                 </div>
               </div>
             </AnimatedSection>

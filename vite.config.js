@@ -12,9 +12,7 @@ export default defineConfig({
       configureServer(server) {
         server.middlewares.use((req, res, next) => {
           const pathname = req.url.split('?')[0].toLowerCase();
-          if (pathname === '/bounten-flyer.pdf') {
-            req.url = '/bounten-flyer.pdf';
-          } else if (pathname === '/bounten-broucher.pdf' || pathname === '/bounten-brochure.pdf') {
+          if (pathname === '/bounten-broucher.pdf' || pathname === '/bounten-brochure.pdf') {
             req.url = '/bounten-brochure.pdf';
           }
           next();

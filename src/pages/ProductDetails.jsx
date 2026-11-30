@@ -17,7 +17,8 @@ import {
   Plus,
   Minus
 } from 'lucide-react';
-import { PRODUCTS_DATA, PRODUCT_HIGHLIGHTS } from '../data/products';
+import { PRODUCTS_DATA, PRODUCT_HIGHLIGHTS, QUICK_FIX_SLIDES } from '../data/products';
+import ImageSlider from '../components/ImageSlider';
 import ProductCard from '../components/ProductCard';
 import AnimatedSection from '../components/AnimatedSection';
 import WhatsAppIcon from '../components/WhatsAppIcon';
@@ -97,13 +98,25 @@ export default function ProductDetails() {
 
             {/* Left: Product Image & Badges (5 cols) */}
             <div className="lg:col-span-5 space-y-3">
-              <div className="relative w-full aspect-square rounded-2xl bg-white border border-slate-200/90 p-2 sm:p-3 flex items-center justify-center overflow-hidden group shadow-xs">
-                <img
-                  src={product.image}
-                  alt={product.name}
-                  className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              </div>
+              {product.category === 'Zoftner Quick Fix' ? (
+                <div className="rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs">
+                  <ImageSlider
+                    key={product.id}
+                    images={QUICK_FIX_SLIDES}
+                    fit="contain"
+                    alt={product.name}
+                    to={`/products/${product.id}`}
+                  />
+                </div>
+              ) : (
+                <div className="relative w-full aspect-square rounded-2xl bg-white border border-slate-200/90 p-2 sm:p-3 flex items-center justify-center overflow-hidden group shadow-xs">
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+              )}
 
               {/* Quality Seals Row */}
               <div className="grid grid-cols-3 gap-2 text-center text-slate-600 text-[10px] sm:text-[11px] font-semibold">
@@ -336,16 +349,6 @@ export default function ProductDetails() {
                   >
                     <FileDown className="w-3.5 h-3.5" />
                     <span>Download Brochure PDF</span>
-                  </a>
-                  <span className="text-slate-300">|</span>
-                  <a
-                    href={COMPANY_CONFIG.flyerUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-press inline-flex items-center gap-1.5 text-xs font-bold text-sky-600 hover:text-sky-800"
-                  >
-                    <FileDown className="w-3.5 h-3.5" />
-                    <span>Download Flyer PDF</span>
                   </a>
                 </div>
               </div>

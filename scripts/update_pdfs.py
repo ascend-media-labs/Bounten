@@ -25,8 +25,8 @@ def create_brochure_page_1():
     img.paste(logo_resized, (70, 35), logo_resized)
     
     # Contact info in header
-    draw.text((850, 45), 'Phone: +91 9542666644', fill=(8, 28, 59), font=font_bold)
-    draw.text((850, 75), 'WhatsApp: +91 9542666644', fill=(16, 185, 129), font=font_bold)
+    draw.text((850, 45), 'Phone: +91 9666877577', fill=(8, 28, 59), font=font_bold)
+    draw.text((850, 75), 'WhatsApp: +91 9666877577', fill=(16, 185, 129), font=font_bold)
     draw.text((850, 105), 'Web: bounten.com', fill=(2, 132, 199), font=font_body)
     
     # Hero Highlight
@@ -93,6 +93,5 @@ def create_brochure_page_1():
 
 page1 = create_brochure_page_1()
 page1.save('public/bounten-brochure.pdf', 'PDF', resolution=150.0)
-page1.save('public/bounten-flyer.pdf', 'PDF', resolution=150.0)
 print('PDF files updated with exact logo!')
 

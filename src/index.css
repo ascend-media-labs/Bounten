@@ -72,6 +72,12 @@ p.text-center {
   text-align-last: center !important;
 }
 
+/* Card summaries are left aligned (overrides the site-wide justification) */
+p.card-summary {
+  text-align: left !important;
+  text-align-last: left !important;
+}
+
 /* Custom smooth scrollbar */
 ::-webkit-scrollbar {
   width: 9px;

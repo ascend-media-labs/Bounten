@@ -12,7 +12,6 @@ import Services from './pages/Services';
 import Solutions from './pages/Solutions';
 import AboutUs from './pages/AboutUs';
 import Benefits from './pages/Benefits';
-import Gallery from './pages/Gallery';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import ShippingPolicy from './pages/ShippingPolicy';
 import RefundPolicy from './pages/RefundPolicy';
@@ -67,7 +66,6 @@ function AppContent() {
             <Route path="/solutions" element={<Solutions />} />
             <Route path="/about" element={<AboutUs />} />
             <Route path="/benefits" element={<Benefits />} />
-            <Route path="/gallery" element={<Gallery />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/shipping-policy" element={<ShippingPolicy />} />
             <Route path="/return-and-refund-policy" element={<RefundPolicy />} />

@@ -131,7 +131,7 @@ export default function Navbar() {
             </span>
             <span className="hidden md:inline text-slate-500">|</span>
             <span className="hidden md:inline whitespace-nowrap">
-              Call / WhatsApp: <a href="tel:+919542666644" className="text-white hover:text-sky-300 font-bold transition-colors">+91 9542666644</a> / <a href="tel:+919666877577" className="text-white hover:text-sky-300 font-bold transition-colors">+91 9666877577</a>
+              Call / WhatsApp: <a href="tel:+919666877577" className="text-white hover:text-sky-300 font-bold transition-colors">+91 9666877577</a>
             </span>
           </div>
 
@@ -141,7 +141,7 @@ export default function Navbar() {
               className="flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 font-medium transition-colors btn-press"
             >
               <WhatsAppIcon className="w-3.5 h-3.5 fill-current flex-shrink-0" />
-              <span>WhatsApp Us: +91 9542666644 / 9666877577</span>
+              <span>WhatsApp Us: +91 9666877577</span>
             </button>
             <span className="hidden sm:inline text-slate-600">|</span>
             <span className="hidden lg:inline text-slate-400">Head Office: Banjara Hills, Hyderabad</span>

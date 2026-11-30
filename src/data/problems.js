@@ -2,8 +2,9 @@ export const HARD_WATER_PROBLEMS = [
   {
     id: "hair-fall-skin",
     title: "Hair Fall & Skin Problems",
+    cardSummary: "Hair fall, dryness and itchy skin.",
     category: "Personal Wellness & Skin Health",
-    cardImage: "/images/problems/problem_hair_fall.jpg",
+    cardImage: "/images/problems/card_hair_fall.jpg",
     accentColor: "sky",
     themeClass: {
       badge: "bg-sky-50 text-sky-700 border-sky-200",
@@ -39,8 +40,9 @@ export const HARD_WATER_PROBLEMS = [
   {
     id: "scaling-taps-showers",
     title: "Scaling Build-up on Taps & Showers",
+    cardSummary: "Chalky scale and stubborn stains.",
     category: "Bathroom Fixtures & Surface Protection",
-    cardImage: "/images/problems/problem_scaling.jpg",
+    cardImage: "/images/problems/card_scaling.jpg",
     accentColor: "emerald",
     themeClass: {
       badge: "bg-emerald-50 text-emerald-700 border-emerald-200",
@@ -76,8 +78,9 @@ export const HARD_WATER_PROBLEMS = [
   {
     id: "household-appliances",
     title: "Impact on Household Appliances",
+    cardSummary: "Lower efficiency and shorter life.",
     category: "Appliance Longevity & Energy Efficiency",
-    cardImage: "/images/problems/problem_appliances.jpg",
+    cardImage: "/images/problems/card_appliances.jpg",
     accentColor: "amber",
     themeClass: {
       badge: "bg-amber-50 text-amber-700 border-amber-200",
@@ -113,9 +116,9 @@ export const HARD_WATER_PROBLEMS = [
   {
     id: "laundry-cleaning",
     title: "Laundry & Cleaning",
-    imagePosition: "center 15%",
+    cardSummary: "Stiff clothes and white residue.",
     category: "Fabric Care & Detergent Savings",
-    cardImage: "/images/problems/problem_laundry.jpg",
+    cardImage: "/images/problems/card_laundry.jpg",
     accentColor: "purple",
     themeClass: {
       badge: "bg-purple-50 text-purple-700 border-purple-200",

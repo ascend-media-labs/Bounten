@@ -54,15 +54,6 @@ export default function Footer() {
                 <FileDown className="w-3.5 h-3.5 flex-shrink-0" />
                 <span>Brochure</span>
               </a>
-              <a
-                href={COMPANY_CONFIG.flyerUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-press inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-sky-400 hover:text-white border border-slate-700 px-3.5 py-2 rounded-lg font-bold text-xs transition-all whitespace-nowrap"
-              >
-                <FileDown className="w-3.5 h-3.5 flex-shrink-0" />
-                <span>Flyer</span>
-              </a>
             </div>
           </div>
         </div>
@@ -104,8 +95,7 @@ export default function Footer() {
                 { name: 'Zoftner Quick Fix', path: '/products?cat=Zoftner+Quick+Fix' },
                 { name: 'Services & AMC', path: '/services' },
                 { name: 'Solutions & Uses', path: '/solutions' },
-                { name: 'About Bounten', path: '/about' },
-                { name: 'Installation Gallery', path: '/gallery' }
+                { name: 'About Bounten', path: '/about' }
               ].map((item, idx) => (
                 <li key={idx}>
                   <Link
@@ -161,15 +151,6 @@ export default function Footer() {
                   <FileDown className="w-3 h-3 text-sky-400 flex-shrink-0" />
                   <span>Brochure (PDF)</span>
                 </a>
-                <a
-                  href={COMPANY_CONFIG.flyerUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-1 text-slate-300 hover:text-sky-400 transition-colors py-0.5"
-                >
-                  <FileDown className="w-3 h-3 text-sky-400 flex-shrink-0" />
-                  <span>Flyer (PDF)</span>
-                </a>
               </div>
             </div>
           </div>
@@ -190,7 +171,7 @@ export default function Footer() {
                 {COMPANY_CONFIG.headOffice.fullAddress}
               </p>
               <p className="text-slate-400 text-[10.5px] pt-0.5">
-                Phone / WhatsApp: <a href="tel:+919542666644" className="text-sky-400 hover:underline">+91 9542666644</a> / <a href="tel:+919666877577" className="text-sky-400 hover:underline">+91 9666877577</a>
+                Phone / WhatsApp: <a href="tel:+919666877577" className="text-sky-400 hover:underline">+91 9666877577</a>
               </p>
             </div>
 

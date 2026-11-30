@@ -48,7 +48,7 @@ export default function WhatsAppButton() {
         
         {/* 1. Phone Call Floating Button (Directly Above WhatsApp) */}
         <a
-          href={`tel:${COMPANY_CONFIG.whatsappNumber}`}
+          href={`tel:+${COMPANY_CONFIG.whatsappNumber}`}
           className="group relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-[#081C3B] hover:bg-[#0B2447] text-white rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-110 active:scale-95 focus:outline-none focus:ring-4 focus:ring-sky-300/60 cursor-pointer"
           aria-label="Call Bounten Support"
           title={`Call Bounten: ${COMPANY_CONFIG.displayWhatsApp}`}

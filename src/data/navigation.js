@@ -5,18 +5,11 @@ export const NAV_LINKS = [
   { name: "Services", path: "/services", sectionId: "services" },
   { name: "Benefits", path: "/benefits", sectionId: "benefits" },
   { name: "Solutions", path: "/solutions", sectionId: "solutions" },
-  { name: "Gallery", path: "/gallery", sectionId: "gallery" },
   { 
     name: "Brochure", 
     path: "/bounten-brochure.pdf",
     isDownload: true,
     fileName: "Bounten-Broucher.pdf"
-  },
-  { 
-    name: "Flyer", 
-    path: "/bounten-flyer.pdf",
-    isDownload: true,
-    fileName: "Bounten-Flyer.pdf"
   }
 ];
 
@@ -27,8 +20,7 @@ export const FOOTER_LINKS = {
     { name: "Products", path: "/products" },
     { name: "Services", path: "/services" },
     { name: "Benefits", path: "/benefits" },
-    { name: "Solutions", path: "/solutions" },
-    { name: "Gallery", path: "/gallery" }
+    { name: "Solutions", path: "/solutions" }
   ],
   policies: [
     { name: "Privacy Policy", path: "/privacy-policy" },

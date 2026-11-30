@@ -14,23 +14,27 @@ import {
 import { PRODUCTS_DATA, CATEGORIES, PRODUCT_HIGHLIGHTS } from '../data/products';
 import ProductCard from '../components/ProductCard';
 import AnimatedSection from '../components/AnimatedSection';
-import WhatsAppIcon from '../components/WhatsAppIcon';
-import { openProductEnquiry, openGeneralEnquiry } from '../utils/whatsapp';
-import { COMPANY_CONFIG } from '../data/config';
+
+const ATTRIBUTE_FILTERS = [
+  { id: 'all', label: 'All Attributes' },
+  { id: 'with-bag', label: 'With Bag Filter (Zoftner Pro)' },
+  { id: 'without-bag', label: 'Without Bag Filter (Zoftner Quick Fix)' },
+  { id: 'under-10k', label: 'Under ₹10,000 (Descalers & Minis)' },
+  { id: 'above-50k', label: '₹50,000 & Above (Whole-Property Systems)' }
+];
 
 export default function Products() {
   const [searchParams, setSearchParams] = useSearchParams();
 
   // Search, category, sort and pagination states
   const [searchQuery, setSearchQuery] = useState(searchParams.get('q') || '');
-  const [searchInputText, setSearchInputText] = useState(searchParams.get('q') || '');
   const [selectedCategory, setSelectedCategory] = useState(searchParams.get('cat') || 'All Products');
   const [selectedAttribute, setSelectedAttribute] = useState('all');
   const [sortBy, setSortBy] = useState('default');
   const [currentPage, setCurrentPage] = useState(1);
 
-  // Exactly 9 products per page as shown in example screenshot
-  const ITEMS_PER_PAGE = 9;
+  // 12 fills complete rows in the 2 and 3 column layouts
+  const ITEMS_PER_PAGE = 12;
 
   // Sync category & search when URL search params change (e.g. from footer or home links)
   useEffect(() => {
@@ -43,7 +47,6 @@ export default function Products() {
     const q = searchParams.get('q');
     if (q !== null) {
       setSearchQuery(q);
-      setSearchInputText(q);
     }
     setCurrentPage(1);
   }, [searchParams]);
@@ -56,18 +59,6 @@ export default function Products() {
       searchParams.delete('cat');
     } else {
       searchParams.set('cat', category);
-    }
-    setSearchParams(searchParams);
-  };
-
-  const handleSearchSubmit = (e) => {
-    if (e) e.preventDefault();
-    setSearchQuery(searchInputText);
-    setCurrentPage(1);
-    if (searchInputText.trim()) {
-      searchParams.set('q', searchInputText.trim());
-    } else {
-      searchParams.delete('q');
     }
     setSearchParams(searchParams);
   };
@@ -133,7 +124,7 @@ export default function Products() {
   const totalItems = filteredAndSortedProducts.length;
   const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE) || 1;
 
-  // Slice for current page (exactly 9 products on page 1)
+  // Slice for the current page
   const displayedProducts = useMemo(() => {
     const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
     return filteredAndSortedProducts.slice(startIndex, startIndex + ITEMS_PER_PAGE);
@@ -157,14 +148,14 @@ export default function Products() {
         </nav>
 
         {/* ============================================================== */}
-        {/* MAIN STORE CONTAINER (GRID ON LEFT + SIDEBAR ON RIGHT)        */}
+        {/* MAIN STORE CONTAINER (FULL WIDTH)                             */}
         {/* ============================================================== */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div>
           
           {/* ============================================================ */}
-          {/* LEFT: CATEGORY CARDS + 3x3 PRODUCT GRID                     */}
+          {/* CATEGORY CARDS + PRODUCT GRID                               */}
           {/* ============================================================ */}
-          <div className="lg:col-span-8 xl:col-span-9 space-y-6">
+          <div className="space-y-6">
             
             {/* Top: Two Categories Showcase Cards (Direct Selection) */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -275,6 +266,29 @@ export default function Products() {
               </button>
             </div>
 
+            {/* Attribute Filter Strip */}
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="text-slate-500 font-medium">Filter by Attribute:</span>
+              {ATTRIBUTE_FILTERS.map(({ id, label }) => (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => {
+                    setSelectedAttribute(id);
+                    setCurrentPage(1);
+                  }}
+                  aria-pressed={selectedAttribute === id}
+                  className={`px-3 py-1 rounded-full text-xs font-bold transition-colors cursor-pointer ${
+                    selectedAttribute === id
+                      ? 'bg-[#1d5ed8] text-white shadow-xs'
+                      : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+
             {/* Top Toolbar: Products Side Heading on Left + Sorting Dropdown on Right */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-3">
               <div>
@@ -307,9 +321,9 @@ export default function Products() {
               </div>
             </div>
 
-            {/* 3 Columns Grid of Products (9 items per page) */}
+            {/* 3 Columns Grid of Products (12 items per page) */}
             {displayedProducts.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-7">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
                 {displayedProducts.map((product, idx) => (
                   <AnimatedSection key={product.id} animation="fade-up" delay={idx * 50} duration={500}>
                     <ProductCard product={product} />
@@ -323,7 +337,6 @@ export default function Products() {
                 <button
                   onClick={() => {
                     setSearchQuery('');
-                    setSearchInputText('');
                     setSelectedCategory('All Products');
                     setSelectedAttribute('all');
                   }}
@@ -379,188 +392,6 @@ export default function Products() {
             )}
 
           </div>
-
-          {/* ============================================================ */}
-          {/* RIGHT SIDEBAR: CATEGORIES, CART, FILTER BY ATTRIBUTE         */}
-          {/* ============================================================ */}
-          <aside className="lg:col-span-4 xl:col-span-3 space-y-8 text-left border-l border-slate-100 lg:pl-8">
-            
-            {/* 1. Categories Section */}
-            <div className="space-y-4">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-                Categories
-              </h2>
-
-              {/* Search Form */}
-              <form onSubmit={handleSearchSubmit} className="space-y-2">
-                <label className="text-xs text-slate-600 font-medium block">Search</label>
-                <div className="space-y-2">
-                  <input
-                    type="text"
-                    value={searchInputText}
-                    onChange={(e) => setSearchInputText(e.target.value)}
-                    placeholder="Search products..."
-                    className="w-full border border-slate-300 rounded px-3 py-1.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-2xs"
-                  />
-                  <button
-                    type="submit"
-                    className="bg-[#1d5ed8] hover:bg-[#154db8] text-white px-4 py-1.5 rounded text-xs font-semibold transition-colors shadow-2xs cursor-pointer"
-                  >
-                    Search
-                  </button>
-                </div>
-              </form>
-
-              {/* Category Links List: Strictly Only Two Categories */}
-              <div className="space-y-2.5 pt-2 text-xs">
-                <div>
-                  <button
-                    onClick={() => handleCategorySelect('All Products')}
-                    className={`flex items-center justify-between w-full text-left py-1.5 px-3 rounded-lg transition-colors cursor-pointer ${
-                      selectedCategory === 'All Products'
-                        ? 'bg-[#081C3B] text-white font-bold'
-                        : 'text-slate-700 hover:bg-slate-100'
-                    }`}
-                  >
-                    <span>All Products</span>
-                    <span className="text-[11px] opacity-80">{PRODUCTS_DATA.length}</span>
-                  </button>
-                </div>
-
-                <div>
-                  <button
-                    onClick={() => handleCategorySelect('Zoftner Pro')}
-                    className={`flex flex-col w-full text-left p-3 rounded-xl border transition-all duration-300 cursor-pointer ${
-                      selectedCategory === 'Zoftner Pro'
-                        ? 'border-sky-500 bg-sky-50/90 text-sky-950 font-bold shadow-[0_0_15px_rgba(2,132,199,0.3)] ring-1 ring-sky-400'
-                        : 'border-slate-200 text-slate-700 hover:border-sky-400 hover:bg-slate-50 hover:shadow-[0_0_15px_rgba(2,132,199,0.3)]'
-                    }`}
-                  >
-                    <div className="flex items-center justify-between w-full">
-                      <span className="font-bold text-xs text-[#081C3B]">1. Zoftner Pro</span>
-                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-sky-100 text-sky-800 font-bold">
-                        {PRODUCTS_DATA.filter((p) => p.category === 'Zoftner Pro').length}
-                      </span>
-                    </div>
-                    <span className="text-[11px] font-semibold text-emerald-700 mt-1">
-                      All models come with a bag filter.
-                    </span>
-                  </button>
-                </div>
-
-                <div>
-                  <button
-                    onClick={() => handleCategorySelect('Zoftner Quick Fix')}
-                    className={`flex flex-col w-full text-left p-3 rounded-xl border transition-all duration-300 cursor-pointer ${
-                      selectedCategory === 'Zoftner Quick Fix'
-                        ? 'border-slate-800 bg-slate-100 text-slate-900 font-bold shadow-[0_0_15px_rgba(8,28,59,0.35)] ring-1 ring-slate-700'
-                        : 'border-slate-200 text-slate-700 hover:border-[#081C3B] hover:bg-slate-50 hover:shadow-[0_0_15px_rgba(8,28,59,0.35)]'
-                    }`}
-                  >
-                    <div className="flex items-center justify-between w-full">
-                      <span className="font-bold text-xs text-[#081C3B]">2. Zoftner Quick Fix</span>
-                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-slate-200 text-slate-800 font-bold">
-                        {PRODUCTS_DATA.filter((p) => p.category === 'Zoftner Quick Fix').length}
-                      </span>
-                    </div>
-                    <span className="text-[11px] font-semibold text-slate-600 mt-1">
-                      All models come without a bag filter.
-                    </span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            {/* 2. Direct WhatsApp Assistance */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-                Direct Consultation
-              </h2>
-              <div className="bg-emerald-50/70 border border-emerald-200/80 rounded-xl p-4 space-y-3">
-                <div className="flex items-center gap-2 text-xs font-bold text-emerald-800">
-                  <WhatsAppIcon className="w-4 h-4 fill-[#25D366]" />
-                  <span>Instant Technical Guidance</span>
-                </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Need help choosing the right capacity or model? Connect directly with our certified water specialists on WhatsApp.
-                </p>
-                <button
-                  onClick={openGeneralEnquiry}
-                  className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white py-2.5 px-3 rounded-lg text-xs font-bold shadow-xs transition-colors"
-                >
-                  <WhatsAppIcon className="w-4 h-4 fill-white" />
-                  <span>Enquire on WhatsApp</span>
-                </button>
-              </div>
-            </div>
-
-            {/* 3. Filter by attribute Section */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-                Filter by attribute
-              </h2>
-
-              <div className="space-y-1.5 text-xs">
-                <button
-                  onClick={() => {
-                    setSelectedAttribute('all');
-                    setCurrentPage(1);
-                  }}
-                  className={`block w-full text-left py-1 hover:text-blue-600 transition-colors ${
-                    selectedAttribute === 'all' ? 'text-blue-600 font-bold' : 'text-slate-600'
-                  }`}
-                >
-                  All Attributes
-                </button>
-                <button
-                  onClick={() => {
-                    setSelectedAttribute('with-bag');
-                    setCurrentPage(1);
-                  }}
-                  className={`block w-full text-left py-1 hover:text-blue-600 transition-colors ${
-                    selectedAttribute === 'with-bag' ? 'text-blue-600 font-bold' : 'text-slate-600'
-                  }`}
-                >
-                  With Bag Filter (Zoftner Pro)
-                </button>
-                <button
-                  onClick={() => {
-                    setSelectedAttribute('without-bag');
-                    setCurrentPage(1);
-                  }}
-                  className={`block w-full text-left py-1 hover:text-blue-600 transition-colors ${
-                    selectedAttribute === 'without-bag' ? 'text-blue-600 font-bold' : 'text-slate-600'
-                  }`}
-                >
-                  Without Bag Filter (Zoftner Quick Fix)
-                </button>
-                <button
-                  onClick={() => {
-                    setSelectedAttribute('under-10k');
-                    setCurrentPage(1);
-                  }}
-                  className={`block w-full text-left py-1 hover:text-blue-600 transition-colors ${
-                    selectedAttribute === 'under-10k' ? 'text-blue-600 font-bold' : 'text-slate-600'
-                  }`}
-                >
-                  Under ₹10,000 (Descalers & Minis)
-                </button>
-                <button
-                  onClick={() => {
-                    setSelectedAttribute('above-50k');
-                    setCurrentPage(1);
-                  }}
-                  className={`block w-full text-left py-1 hover:text-blue-600 transition-colors ${
-                    selectedAttribute === 'above-50k' ? 'text-blue-600 font-bold' : 'text-slate-600'
-                  }`}
-                >
-                  ₹50,000 & Above (Whole-Property Systems)
-                </button>
-              </div>
-            </div>
-
-          </aside>
-
         </div>
 
         {/* ============================================================== */}
