@@ -97,7 +97,7 @@ export default function ProductDetails() {
           <div className="bg-white rounded-2xl p-4 sm:p-6 lg:p-7 border border-slate-200/90 shadow-sm hover-lift transition-all grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-start">
 
             {/* Left: Product Image & Badges (5 cols) */}
-            <div className="lg:col-span-5 space-y-3">
+            <div className="lg:col-span-5 w-full max-w-md mx-auto space-y-3">
               <div className="rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs">
                 <ImageSlider
                   key={product.id}

@@ -18,7 +18,7 @@ export const CATEGORIES = [
 // Photo slideshow shown on every Zoftner Pro product card
 // Photos shown for every Zoftner Quick Fix model
 export const QUICK_FIX_SLIDES = [
-  '/images/products/quick-fix/quick-fix-2.jpg',
+  '/images/products/quick-fix/quick-fix-3.jpg',
   '/images/products/quick-fix/quick-fix-1.jpg'
 ];
 
@@ -692,7 +692,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 35,
     "popularity": 92,
     "dateAdded": "2024-03-02",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
+    "image": "/images/products/quick-fix/quick-fix-3.jpg",
     "shortDescription": "Streamlined 1,000 LPH inline electrolysis water softener without bag filter for direct plumbing in 1-2 BHK homes.",
     "description": "Zoftnor Quick Fix - Q1 delivers 1,000 LPH of electrolytic hard water conditioning in a streamlined, compact inline design without a bag filter. Ideal for properties where pre-filtration is already installed or water has low suspended silt, it neutralizes limescale bonding directly on inlet pipes with zero salt and zero chemicals.",
     "specifications": [
@@ -785,7 +785,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 41,
     "popularity": 94,
     "dateAdded": "2024-03-08",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
+    "image": "/images/products/quick-fix/quick-fix-3.jpg",
     "shortDescription": "High-efficiency 2,000 LPH inline water softener without bag filter for 2-3 BHK homes and independent duplexes.",
     "description": "The Zoftnor Quick Fix - Q2 offers 2,000 LPH capacity in a space-saving configuration without a bag filter. Designed for direct overhead tank outlet or inlet line connection, it protects bathrooms, kitchens, and water heaters from scale build-up while keeping natural minerals intact.",
     "specifications": [
@@ -878,7 +878,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 38,
     "popularity": 90,
     "dateAdded": "2024-03-15",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
+    "image": "/images/products/quick-fix/quick-fix-3.jpg",
     "shortDescription": "Robust 3,000 LPH inline water softener without bag filter for villas, joint family houses, and commercial kitchens.",
     "description": "Zoftnor Quick Fix - Q3 delivers 3,000 LPH flow capacity without a bag filter assembly, making it the perfect scale prevention solution for large villas and commercial facilities with existing pre-treatment lines. Eliminates hard water scaling using high-efficiency electrolysis without chemical consumables.",
     "specifications": [
@@ -969,7 +969,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 29,
     "popularity": 88,
     "dateAdded": "2024-03-20",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
+    "image": "/images/products/quick-fix/quick-fix-3.jpg",
     "shortDescription": "Heavy-duty 4,000 LPH inline water conditioner without bag filter for luxury villas and boutique commercial spaces.",
     "description": "Zoftnor Quick Fix - Q4 provides powerful 4,000 LPH flow treatment in a direct inline configuration. Designed for large estates, multi-bathroom residences, and commercial kitchens with pre-existing sediment filters.",
     "specifications": [
@@ -1055,7 +1055,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 26,
     "popularity": 87,
     "dateAdded": "2024-03-24",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
+    "image": "/images/products/quick-fix/quick-fix-3.jpg",
     "shortDescription": "Ultra-capacity 6,000 LPH commercial inline water softener without bag filter for societies, clinics, and resorts.",
     "description": "Zoftnor Quick Fix - Q5 delivers 6,000 Litres Per Hour scale conditioning for apartment blocks, hospitals, and resorts, connecting directly into main water lines.",
     "specifications": [
@@ -1140,7 +1140,7 @@ export const PRODUCTS_DATA = [
     "reviewsCount": 21,
     "popularity": 86,
     "dateAdded": "2024-03-28",
-    "image": "/images/products/quick-fix/quick-fix-2.jpg",
+    "image": "/images/products/quick-fix/quick-fix-3.jpg",
     "shortDescription": "High-volume 8,000 LPH industrial electrolytic water softening column for commercial complexes and apartment blocks.",
     "description": "Zoftnor Quick Fix - Q6 is a high-volume 8,000 LPH industrial stainless steel electrolytic reactor column designed for heavy commercial facilities, gated complexes, and production lines.",
     "specifications": [

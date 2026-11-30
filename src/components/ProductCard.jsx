@@ -21,8 +21,8 @@ export default function ProductCard({ product }) {
       />
 
       {/* Card Content Section */}
-      <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
-        <div className="space-y-2.5">
+      <div className="p-3.5 flex-1 flex flex-col justify-between space-y-2.5">
+        <div className="space-y-1.5">
           {/* Product Name with color transition */}
           <Link to={`/products/${product.id}`}>
             <h3 className="text-lg font-bold text-[#081C3B] group-hover:text-sky-600 transition-colors duration-300 line-clamp-1">
@@ -32,7 +32,7 @@ export default function ProductCard({ product }) {
 
           {/* Pricing Row */}
           <div className="flex items-baseline gap-2">
-            <span className="text-2xl font-black text-[#081C3B] group-hover:text-slate-900 transition-colors">
+            <span className="text-xl font-black text-[#081C3B] group-hover:text-slate-900 transition-colors">
               {formattedPrice}
             </span>
             {formattedOriginalPrice && (
@@ -56,29 +56,29 @@ export default function ProductCard({ product }) {
           </div>
 
           {/* Short Description */}
-          <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed font-normal">
+          <p className="card-summary text-xs text-slate-600 line-clamp-1 leading-relaxed font-normal">
             {product.shortDescription}
           </p>
         </div>
 
         {/* CTA Buttons: View Details & Enquire on WhatsApp */}
-        <div className="pt-2 space-y-2">
+        <div className="grid grid-cols-2 gap-2">
           {/* Primary WhatsApp Enquiry Button with tactile click */}
           <button
             onClick={() => openProductEnquiry(product)}
-            className="btn-press w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white py-2.5 px-3 rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition-all"
+            className="btn-press w-full flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#20bd5a] text-white py-2 px-2 rounded-xl font-bold text-xs whitespace-nowrap shadow-md hover:shadow-lg transition-all"
             title={`Enquire on WhatsApp about ${product.name}`}
           >
             <WhatsAppIcon className="w-4 h-4 fill-white transform group-hover:rotate-12 transition-transform duration-300" />
-            <span>Enquire on WhatsApp</span>
+            <span>WhatsApp Enquiry</span>
           </button>
 
           {/* Secondary View Details Link with arrow slide on hover */}
           <Link
             to={`/products/${product.id}`}
-            className="w-full flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-sky-50 hover:text-sky-700 text-slate-700 py-2 px-3 rounded-xl font-semibold text-xs transition-all duration-300 group/btn"
+            className="w-full flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-sky-50 hover:text-sky-700 text-slate-700 py-2 px-2 whitespace-nowrap rounded-xl font-semibold text-xs transition-all duration-300 group/btn"
           >
-            <span>View Details & Specs</span>
+            <span>View Details</span>
             <ArrowRight className="w-3.5 h-3.5 transform group-hover/btn:translate-x-1 transition-transform duration-300" />
           </Link>
         </div>
